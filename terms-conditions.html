@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16740811327"></script>
+    <script>
+      
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+      
+        gtag('config', 'AW-16740811327');
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-T552FNMS');
+    </script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=1280, initial-scale=0.3, maximum-scale=0.3, user-scalable=no">
+    <script type="application/ld+json">
+      
+          {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mahakalchirocare.in/"}, {"@type": "ListItem", "position": 2, "name": "Terms & Conditions", "item": "https://mahakalchirocare.in/terms-conditions"}]}
+          
+    </script>
+    <!--
+      NOTE FOR WHOEVER PASTES THIS INTO WEBOO:
+      Neeche di gayi style/script tags *exactly wahi* hain jo homepage ke
+      <head> me hain (copy kiya gaya hai) — taaki ye page bhi same look rahe.
+      Agar homepage ka CSS future me update ho, to is page ka style block bhi
+      wahi se dobara copy kar lena, taaki dono sync me rahein.
+    -->
+    <style>
+      :root {
+        --brand:#2C4A42;
+        --brand2:#41665C;
+        --dark:#17312B;
+        --mint:#EEF4F2;
+        --paper:#F7FAF9;
+        --gold:#C8A45D;
+        --text:#18302B;
+        --muted:#687873;
+        --white:#fff;
+        --line:#DDE8E4;
+        --shadow:0 18px 55px rgba(23,49,43,.10);
+        --radius:22px;
+        --max:1180px;
+      }
+      * {
+        box-sizing:border-box
+      }
+      html {
+        scroll-behavior:smooth
+      }
+      body {
+        margin:0;
+        font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+        color:var(--text);
+        background:#fff;
+        line-height:1.6
+      }
+      h1,h2,h3,h4 {
+        font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+        line-height:1.12;
+        margin:0
+      }
+      a {
+        text-decoration:none;
+        color:inherit
+      }
+      .container {
+        width:min(var(--max),calc(100% - 40px));
+        margin:auto
+      }
+      .topbar {
+        background:var(--dark);
+        color:#dce8e4;
+        font-size:13px
+      }
+      .topbar .container {
+        display:flex;
+        justify-content:space-between;
+        gap:20px;
+        padding:9px 0
+      }
+      :root {
+        --navbar-background: transparent;
+        --navbar-border: transparent;
+      }
+      .nav {
+        position:sticky;
+        top:0;
+        z-index:50;
+        background:var(--navbar-background) !important;
+        backdrop-filter:none;
+        -webkit-backdrop-filter:none;
+        border-bottom:1px solid var(--navbar-border);
+      }
+      .navin {
+        height:78px;
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        gap:24px
+      }
+      .logo {
+        display:flex;
+        align-items:center;
+        font-weight:800
+      }
+      .official-logo {
+        display:block;
+        width:230px;
+        height:auto;
+        max-height:60px;
+        object-fit:contain
+      }
+      .menu {
+        display:flex;
+        align-items:center;
+        gap:28px;
+        font-size:14px;
+        font-weight:600;
+        color:#fff
+      }
+      .menu a {
+        color:#fff
+      }
+      .menu a:hover {
+        color:#eef4f2
+      }
+      .btn {
+        display:inline-flex;
+        align-items:center;
+        justify-content:center;
+        gap:9px;
+        border:0;
+        border-radius:999px;
+        padding:13px 21px;
+        font-weight:700;
+        cursor:pointer;
+        position:relative;
+        overflow:hidden
+      }
+      .btn-primary {
+        background:var(--brand);
+        color:#fff;
+        box-shadow:0 10px 25px rgba(44,74,66,.18)
+      }
+      .btn-primary:hover {
+        background:var(--dark)
+      }
+      .btn-light {
+        background:#fff;
+        color:var(--brand);
+        border:1px solid var(--line)
+      }
+      .mobile {
+        display:none;
+        background:none;
+        border:0;
+        font-size:26px;
+        color:#fff
+      }
+      @media(max-width:980px) {
+        .nav .mobile {
+          display:flex
+        }
+        .menu {
+          display:none
+        }
+        .menu.mobile-open {
+          display:flex;
+          position:absolute;
+          left:15px;
+          right:15px;
+          top:73px;
+          flex-direction:column;
+          align-items:stretch;
+          gap:3px;
+          padding:14px;
+          background:var(--dark);
+          border-radius:18px;
+          box-shadow:0 22px 45px rgba(0,0,0,.2)
+        }
+        .menu.mobile-open a {
+          padding:11px 13px;
+          border-radius:10px
+        }
+        .menu.mobile-open .btn {
+          margin-top:8px
+        }
+      }
+      .page-hero {
+        padding:clamp(96px,12vw,150px) 0 72px;
+        background:linear-gradient(135deg,var(--dark),var(--brand));
+        color:#fff;
+        position:relative;
+        overflow:hidden
+      }
+      .page-hero:after {
+        content:"";
+        position:absolute;
+        width:420px;
+        height:420px;
+        border-radius:50%;
+        right:-160px;
+        top:-170px;
+        background:rgba(200,164,93,.16);
+        filter:blur(8px)
+      }
+      .page-hero .container {
+        position:relative;
+        z-index:1
+      }
+      .page-hero h1 {
+        font-family:Manrope,'DM Sans',sans-serif;
+        font-size:clamp(42px,6vw,76px);
+        letter-spacing:-.045em;
+        max-width:900px
+      }
+      .page-hero h1 em {
+        font-family:Georgia,'Times New Roman',serif;
+        font-weight:400;
+        color:#f3e6c8
+      }
+      .page-hero p {
+        max-width:720px;
+        color:rgba(255,255,255,.78);
+        font-size:18px;
+        margin:22px 0 0
+      }
+      .page-content {
+        padding:78px 0
+      }
+      .breadcrumb {
+        font-size:13px;
+        color:rgba(255,255,255,.68);
+        margin-bottom:16px
+      }
+      .breadcrumb a {
+        text-decoration:underline;
+        text-underline-offset:3px
+      }
+      .detail-grid {
+        display:grid;
+        grid-template-columns:minmax(0,1.35fr) minmax(280px,.65fr);
+        gap:34px;
+        align-items:start
+      }
+      .detail-card {
+        background:#fff;
+        border:1px solid var(--line);
+        border-radius:24px;
+        padding:34px;
+        box-shadow:var(--shadow)
+      }
+      .detail-card h3 {
+        font-size:20px;
+        margin:26px 0 10px;
+        font-family:Manrope,'DM Sans',sans-serif
+      }
+      .detail-card p, .detail-card li {
+        color:var(--muted)
+      }
+      .detail-card ul {
+        padding-left:20px
+      }
+      .detail-aside {
+        background:linear-gradient(145deg,var(--mint),#fff);
+        border:1px solid var(--line);
+        border-radius:24px;
+        padding:28px;
+        position:sticky;
+        top:100px
+      }
+      .detail-aside .btn {
+        width:100%;
+        justify-content:center;
+        margin-top:12px
+      }
+      footer {
+        background:#102720;
+        color:#b9cac4;
+        padding:60px 0 22px
+      }
+      .foot-grid {
+        display:grid;
+        grid-template-columns:1.5fr 1fr 1fr;
+        gap:40px
+      }
+      .foot-brand {
+        color:#fff;
+        font-size:22px;
+        font-family:Manrope;
+        font-weight:800
+      }
+      .foot h4, footer h4 {
+        color:#fff;
+        margin-bottom:15px
+      }
+      footer a {
+        display:block;
+        font-size:13px;
+        margin:9px 0
+      }
+      .copyright {
+        border-top:1px solid rgba(255,255,255,.1);
+        margin-top:45px;
+        padding-top:20px;
+        font-size:11px;
+        display:flex;
+        justify-content:space-between;
+        gap:20px
+      }
+      @media(max-width:800px) {
+        .detail-grid {
+          grid-template-columns:1fr
+        }
+        .detail-aside {
+          position:static
+        }
+        .page-content {
+          padding:58px 0
+        }
+        .page-hero {
+          padding-top:110px
+        }
+      }
+      @media(max-width:620px) {
+        .container {
+          width:calc(100% - 40px)
+        }
+        .detail-card {
+          padding:24px
+        }
+        .page-hero h1 {
+          font-size:42px
+        }
+        .foot-grid {
+          grid-template-columns:1fr
+        }
+        .copyright {
+          flex-direction:column
+        }
+      }
+      @media(max-width:1279px) and (hover:none) and (pointer:coarse) {
+        html,body {
+          min-width:1280px !important;
+          width:1280px !important
+        }
+        body {
+          overflow-x:hidden !important
+        }
+      }
+    </style>
+    <script id="su-tw-cdn" src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+      body, body * {
+        font-family:'DM Sans',Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      }
+      h1,h2,h3,h4,h5,h6,.foot-brand,.menu,.btn,.badge,strong {
+        font-family:'Manrope','DM Sans',Inter,ui-sans-serif,system-ui,sans-serif;
+      }
+    </style>
+    <script>
+      
+            (function(){
+              function fitDesktopCanvas(){
+                var isTouchDevice = window.matchMedia && window.matchMedia('(hover:none) and (pointer:coarse)').matches;
+                var w = window.innerWidth || document.documentElement.clientWidth || 1280;
+                var scale = isTouchDevice && w < 1280 ? Math.max(0.25, w / 1280) : 1;
+                if (document.body) document.body.style.zoom = String(scale);
+              }
+              if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', fitDesktopCanvas, {once:true}); } else { fitDesktopCanvas(); }
+              window.addEventListener('resize', fitDesktopCanvas, {passive:true});
+            })();
+          
+    </script>
+    <title>
+      Terms &amp; Conditions | Mahakal Chiro Care
+    </title>
+    <meta name="description" content="Terms &amp; Conditions for Mahakal Chiro Care &amp; Wellness Centre, Ujjain — website use, appointments, and patient information.">
+    <link rel="canonical" href="https://mahakalchirocare.in/terms-conditions">
+    <meta property="og:title" content="Terms &amp; Conditions | Mahakal Chiro Care">
+    <meta property="og:description" content="Terms &amp; Conditions for Mahakal Chiro Care &amp; Wellness Centre, Ujjain.">
+    <meta property="og:image" content="mahakal-chiro-care-logo.png">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap">
+  </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+      <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T552FNMS" height="0" width="0" style="display:none;visibility:hidden" data-se="24">
+      </iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <div class="topbar">
+      <div class="container">
+        <span>
+          Advanced Non-Surgical Pain Management • Ujjain
+        </span>
+        <span>
+          Mon–Sat 09:00 AM–7:00 PM • Sunday by appointment
+        </span>
+      </div>
+    </div>
+    <main class="">
+      <header class="nav">
+        <div class="container navin">
+          <a aria-label="Mahakal Chiro Care &amp; Wellness Centre" class="logo" href="index.html">
+            <img alt="Mahakal Chiro Care &amp; Wellness Centre" class="official-logo" decoding="async" loading="lazy" src="https://myappz-v2.b-cdn.net/agency/8ed3374a-cb53-4393-8571-25d9760cb5d0/sub/8c8c7f55-12f5-476b-8cfa-90d147225f2a/uploads/c8b62f03-68c2-47e3-975c-b02a054d41b6.webp" style="filter: brightness(200%) contrast(200%) saturate(200%); box-shadow: none; max-width: 100%; width: 230px; height: auto;">
+          </a>
+          <nav aria-label="Main navigation" class="menu">
+            <a href="about.html">
+              About
+            </a>
+            <a href="treatments.html">
+              Treatments
+            </a>
+            <a href="gallery.html">
+              Gallery
+            </a>
+            <a href="doctor.html">
+              Doctor
+            </a>
+            <a href="contact.html">
+              Contact
+            </a>
+            <a href="https://wa.me/919074584039?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20at%20Mahakal%20Chiro%20Care." class="btn btn-primary nav-appointment" data-su-action="Open a popup" data-su-popup-trigger="">
+              <span style="font-size: 16px;">
+                Book Appointment
+              </span>
+            </a>
+          </nav>
+          <button type="button" aria-label="Open menu" aria-expanded="false" class="mobile" onclick="(function(b){var m=b.parentElement.querySelector('.menu');var o=m.classList.toggle('mobile-open');b.setAttribute('aria-expanded',o?'true':'false');})(this)">
+            ☰
+          </button>
+        </div>
+      </header>
+      <section class="page-hero">
+        <div class="container">
+          <div class="breadcrumb">
+            <a href="index.html">
+              Home
+            </a>
+            / Terms &amp; Conditions
+          </div>
+          <h1>
+            Terms &amp;
+            <em>
+              Conditions
+            </em>
+          </h1>
+          <p>
+            Please read these terms carefully before using the Mahakal Chiro Care &amp; Wellness Centre website or booking an appointment with us.
+          </p>
+        </div>
+      </section>
+      <section class="page-content">
+        <div class="container detail-grid">
+          <article class="detail-card">
+            <p>
+              <em>
+                Last updated: 7 December 2026
+              </em>
+            </p>
+            <h3>
+              1. Introduction
+            </h3>
+            <p>
+              Welcome to the website of Mahakal Chiro Care &amp; Wellness Centre ("the Centre", "we", "us", "our"), located at Dhabla Fanta, near Bansal Warehouse, Unhel–Nagda Road, Ujjain, Madhya Pradesh. These Terms &amp; Conditions ("Terms") govern your use of this website and your interaction with our services, including appointment requests made via WhatsApp or phone. By using this website, you agree to these Terms.
+            </p>
+            <h3>
+              2. About the Centre
+            </h3>
+            <p>
+              Mahakal Chiro Care &amp; Wellness Centre is a pain-management and wellness centre in Ujjain offering non-surgical chiropractic care, physiotherapy, rehabilitation and related diagnostic and medical support, under the clinical guidance of Dr. Jitendra Parmar.
+            </p>
+            <h3>
+              3. Information on This Website Is Not Medical Advice
+            </h3>
+            <p>
+              All content on this website is provided for general informational purposes only and is not medical advice. It is not a substitute for an in-person consultation, diagnosis or treatment by a qualified healthcare professional. Treatment outcomes vary between patients, and we do not guarantee any specific result, cure or outcome. If you have a medical emergency, please contact emergency services or the nearest hospital immediately.
+            </p>
+            <h3>
+              4. No Doctor–Patient Relationship Through the Website
+            </h3>
+            <p>
+              Browsing this website, filling the appointment form, or messaging us on WhatsApp does not, by itself, create a doctor–patient relationship. That relationship begins only once you have an in-person (or otherwise clinically appropriate) consultation at the Centre.
+            </p>
+            <h3>
+              5. Appointments &amp; Bookings
+            </h3>
+            <ul>
+              <li>
+                Appointment requests made through this website or WhatsApp are requests, not confirmed bookings, until acknowledged by our team.
+              </li>
+              <li>
+                We confirm the date, time and consulting doctor by phone or WhatsApp.
+              </li>
+              <li>
+                Please arrive on time; late arrival may require rescheduling depending on clinic workload.
+              </li>
+              <li>
+                Consultation and treatment charges are payable at the Centre as per our prevailing fee schedule.
+              </li>
+            </ul>
+            <h3>
+              6. Cancellations &amp; Rescheduling
+            </h3>
+            <p>
+              If you need to cancel or reschedule, please let us know as early as possible so the slot can be offered to another patient.
+            </p>
+            <h3>
+              7. Your Responsibilities
+            </h3>
+            <p>
+              When using this website or contacting us, you agree to provide accurate information, use the website only for lawful purposes, and not attempt to interfere with, disrupt, or gain unauthorised access to the website or any accounts connected to it.
+            </p>
+            <h3>
+              8. Testimonials &amp; Reviews
+            </h3>
+            <p>
+              Testimonials published on this website reflect individual patients' own experiences and opinions. They are not a promise or guarantee that you will experience the same or similar results.
+            </p>
+            <h3>
+              9. Intellectual Property
+            </h3>
+            <p>
+              All text, images, logos and other content on this website belong to Mahakal Chiro Care &amp; Wellness Centre, unless otherwise credited, and may not be copied or reused elsewhere without our prior written consent.
+            </p>
+            <h3>
+              10. Third-Party Links &amp; Social Media
+            </h3>
+            <p>
+              This website links to third-party platforms including Facebook, Instagram, YouTube and WhatsApp. We are not responsible for the content, policies or practices of these third-party platforms.
+            </p>
+            <h3>
+              11. Privacy &amp; Your Information
+            </h3>
+            <p>
+              When you share your name, phone number, or details about a health concern — through the appointment form, WhatsApp, or a phone call — we use that information only to respond to your enquiry, schedule your appointment, and provide care. We do not sell your personal information to third parties.
+            </p>
+            <h3>
+              12. Limitation of Liability
+            </h3>
+            <p>
+              To the maximum extent permitted by applicable law, Mahakal Chiro Care &amp; Wellness Centre, its doctors and staff are not liable for indirect or consequential loss arising from reliance on information on this website, or from any delay, error or interruption in its availability. Nothing in these Terms limits liability that cannot be excluded under applicable Indian law, including in relation to clinical care.
+            </p>
+            <h3>
+              13. Changes to These Terms
+            </h3>
+            <p>
+              We may update these Terms from time to time. The revised version will be posted on this page with an updated "Last updated" date.
+            </p>
+            <h3>
+              14. Governing Law &amp; Jurisdiction
+            </h3>
+            <p>
+              These Terms are governed by the laws of India. Any dispute arising out of these Terms, or your use of this website, is subject to the exclusive jurisdiction of the courts at Ujjain, Madhya Pradesh.
+            </p>
+            <h3>
+              15. Contact Us
+            </h3>
+            <p>
+              Phone / WhatsApp:
+              <a href="tel:+919074584039">
+                9074584039
+              </a>
+              <br>
+              Address: Dhabla Fanta, near Bansal Warehouse, Unhel–Nagda Road, Ujjain, Madhya Pradesh 456003
+            </p>
+          </article>
+          <aside class="detail-aside">
+            <h3>
+              Have a question?
+            </h3>
+            <p>
+              Call us or message on WhatsApp — we're happy to help.
+            </p>
+            <a class="btn btn-primary" href="tel:+919074584039">
+              Call Now
+            </a>
+            <a class="btn btn-light" href="https://wa.me/919074584039" target="_blank" rel="noopener">
+              WhatsApp Us
+            </a>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container foot-grid">
+        <div>
+          <div class="foot-brand">
+            Mahakal Chiro Care
+          </div>
+          <p style="font-size:13px;max-width:420px">
+            Advanced non-surgical pain management, chiropractic care, physiotherapy and rehabilitation-focused wellness care in Ujjain.
+          </p>
+        </div>
+        <div style="display:flex;flex-direction:column">
+          <h4>
+            Quick Links
+          </h4>
+          <a href="about.html">
+            About Us
+          </a>
+          <a href="treatments.html">
+            Treatments
+          </a>
+          <a href="gallery.html">
+            Gallery
+          </a>
+          <a href="doctor.html">
+            Meet Dr. Jitendra Parmar
+          </a>
+          <a href="contact.html">
+            Contact
+          </a>
+        </div>
+        <div style="display:flex;flex-direction:column">
+          <h4>
+            Our Services
+          </h4>
+          <a href="treatments.html">
+            Slip Disc / Disc Bulge
+          </a>
+          <a href="treatments.html">
+            Sciatica &amp; Nerve Pain
+          </a>
+          <a href="treatments.html">
+            Knee Pain &amp; Arthritis
+          </a>
+          <a href="treatments.html">
+            Migraine &amp; Headache
+          </a>
+          <a href="treatments.html">
+            Sports Injury Rehab
+          </a>
+        </div>
+      </div>
+      <div class="container copyright">
+        <span>
+          © 2026 Mahakal Chiro Care &amp; Wellness Centre. All Rights Reserved.
+        </span>
+        <span>
+          <a href="terms-conditions.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">
+            Terms &amp; Conditions
+          </a>
+          &nbsp;•&nbsp;mahakalchirocare.in
+        </span>
+      </div>
+    </footer>
+    <script data-reveal-fix="">
+      (function(){
+        var SEL = ".reveal,[data-sa-reveal],[data-reveal],[data-animate],[data-aos],[data-scroll],.scroll-reveal,.fade-in-section,.animate-on-scroll,.reveal-on-scroll";
+        var CLASSES = ["visible","sa-visible","aos-animate","in-view","is-visible","active","show","animated"];
+        function revealAll(){
+          try {
+            document.querySelectorAll(SEL).forEach(function(el){
+              for (var i=0;i<CLASSES.length;i++) el.classList.add(CLASSES[i]);
+            });
+          } catch(e){}
+        }
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', revealAll);
+        else revealAll();
+        setTimeout(revealAll, 150);
+        setTimeout(revealAll, 500);
+        // The builder re-runs this after an in-place agent edit (canvas morph) —
+        // a morphed node comes back with its authored, un-revealed classes.
+        window.__suRevealAll = revealAll;
+      })();
+    </script>
+  <style>[data-su-popup-root]{display:none!important}</style>
+<script>(function(){var U='https://wa.me/919074584039?text='+encodeURIComponent('Hello, I want to book an appointment at Mahakal Chiro Care.');
+window.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-su-popup-trigger]');if(t){e.preventDefault();e.stopImmediatePropagation();location.href=U;}},true);
+document.querySelectorAll('[data-su-form]').forEach(function(f){if(f.closest('[data-su-popup-root]'))return;f.innerHTML='<a href="'+U+'" style="display:inline-block;background:#128C4B;color:#fff;padding:14px 24px;border-radius:999px;text-decoration:none;font-weight:600">Book appointment on WhatsApp</a>';});})();</script>
+</body>
+</html>

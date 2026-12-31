@@ -1,0 +1,5098 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16740811327"></script>
+    <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+        
+          gtag('config', 'AW-16740811327');
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-T552FNMS');
+    </script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=1280, initial-scale=0.3, maximum-scale=0.3, user-scalable=no">
+    <style>
+      :root {
+        --brand:#2C4A42;
+        --brand2:#41665C;
+        --dark:#17312B;
+        --mint:#EEF4F2;
+        --paper:#F7FAF9;
+        --gold:#C8A45D;
+        --text:#18302B;
+        --muted:#687873;
+        --white:#fff;
+        --line:#DDE8E4;
+        --shadow:0 18px 55px rgba(23,49,43,.10);
+        --radius:22px;
+        --max:1180px;
+      }
+      * {
+        box-sizing:border-box
+      }
+      html {
+        scroll-behavior:smooth
+      }
+      body {
+        margin:0;
+        font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+        color:var(--text);
+        background:#fff;
+        line-height:1.6
+      }
+      h1,h2,h3,h4 {
+        font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+        line-height:1.12;
+        margin:0
+      }
+      a {
+        text-decoration:none;
+        color:inherit
+      }
+      .container {
+        width:min(var(--max),calc(100% - 40px));
+        margin:auto
+      }
+      .topbar {
+        background:var(--dark);
+        color:#dce8e4;
+        font-size:13px
+      }
+      .topbar .container {
+        display:flex;
+        justify-content:space-between;
+        gap:20px;
+        padding:9px 0
+      }
+      /* WEBoo editable navbar */       :root {
+        --navbar-background: transparent;
+        --navbar-border: transparent;
+      }
+      .nav {
+        position:sticky;
+        top:0;
+        z-index:50;
+        background:var(--navbar-background) !important;
+        backdrop-filter:none;
+        -webkit-backdrop-filter:none;
+        border-bottom:1px solid var(--navbar-border);
+      }
+      .navin {
+        height:78px;
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        gap:24px
+      }
+      .logo {
+        display:flex;
+        align-items:center;
+        font-weight:800
+      }
+      .official-logo {
+        display:block;
+        width:230px;
+        height:auto;
+        max-height:60px;
+        object-fit:contain
+      }
+      .logo small {
+        display:block;
+        color:var(--muted);
+        font-weight:500;
+        font-size:10px;
+        letter-spacing:.12em;
+        text-transform:uppercase
+      }
+      .menu {
+        display:flex;
+        align-items:center;
+        gap:28px;
+        font-size:14px;
+        font-weight:600;
+        color:#fff
+      }
+      .menu a {
+        color:#fff
+      }
+      .menu a:hover {
+        color:#eef4f2
+      }
+      .btn {
+        display:inline-flex;
+        align-items:center;
+        justify-content:center;
+        gap:9px;
+        border:0;
+        border-radius:999px;
+        padding:13px 21px;
+        font-weight:700;
+        cursor:pointer;
+        transition:.25s
+      }
+      .btn-primary {
+        background:var(--brand);
+        color:#fff;
+        box-shadow:0 10px 25px rgba(44,74,66,.18)
+      }
+      .btn-primary:hover {
+        transform:translateY(-2px);
+        background:var(--dark)
+      }
+      .btn-light {
+        background:#fff;
+        color:var(--brand);
+        border:1px solid var(--line)
+      }
+      .btn-light:hover {
+        transform:translateY(-2px)
+      }
+      .mobile {
+        display:none;
+        background:none;
+        border:0;
+        font-size:26px;
+        color:#fff
+      }
+      .hero {
+        background:radial-gradient(circle at 85% 15%,#dfece7 0,transparent 30%),linear-gradient(135deg,var(--paper),#fff);
+        overflow:hidden
+      }
+      .hero-grid {
+        min-height:650px;
+        display:grid;
+        grid-template-columns:1.03fr .97fr;
+        align-items:center;
+        gap:60px;
+        padding:72px 0
+      }
+      .eyebrow {
+        display:inline-flex;
+        align-items:center;
+        gap:8px;
+        color:var(--brand2);
+        font-weight:800;
+        font-size:12px;
+        letter-spacing:.12em;
+        text-transform:uppercase;
+        margin-bottom:18px
+      }
+      .eyebrow:before {
+        content:"";
+        width:28px;
+        height:2px;
+        background:var(--gold)
+      }
+      .hero h1 {
+        font-size:clamp(42px,5vw,70px);
+        letter-spacing:-.045em;
+        max-width:680px
+      }
+      .hero h1 em {
+        color:var(--brand2);
+        font-style:normal
+      }
+      .hero p {
+        font-size:18px;
+        color:var(--muted);
+        max-width:620px;
+        margin:22px 0 30px
+      }
+      .actions {
+        display:flex;
+        gap:12px;
+        flex-wrap:wrap
+      }
+      .hero-note {
+        display:flex;
+        gap:18px;
+        margin-top:28px;
+        align-items:center
+      }
+      .avatars {
+        display:flex
+      }
+      .avatar {
+        width:34px;
+        height:34px;
+        border-radius:50%;
+        background:var(--brand2);
+        color:#fff;
+        border:2px solid #fff;
+        display:grid;
+        place-items:center;
+        font-size:11px;
+        margin-left:-8px
+      }
+      .avatars .avatar:first-child {
+        margin-left:0
+      }
+      .hero-card {
+        position:relative
+      }
+      .hero-img {
+        height:535px;
+        border-radius:32px;
+        overflow:hidden;
+        box-shadow:var(--shadow);
+        background:linear-gradient(145deg,#284d43,#b9cec7)
+      }
+      .hero-img img {
+        width:100%;
+        height:100%;
+        object-fit:cover
+      }
+      .float-card {
+        position:absolute;
+        left:-30px;
+        bottom:28px;
+        background:#fff;
+        border:1px solid var(--line);
+        border-radius:18px;
+        padding:18px 20px;
+        box-shadow:var(--shadow);
+        max-width:245px
+      }
+      .float-card b {
+        display:block;
+        font-size:26px;
+        color:var(--brand)
+      }
+      .float-card span {
+        font-size:12px;
+        color:var(--muted)
+      }
+      .trust {
+        border-bottom:1px solid var(--line);
+        background:#fff
+      }
+      .trustin {
+        display:grid;
+        grid-template-columns:repeat(4,1fr);
+        padding:25px 0
+      }
+      .trust-item {
+        padding:0 22px;
+        border-right:1px solid var(--line)
+      }
+      .trust-item:last-child {
+        border:0
+      }
+      .trust-item strong {
+        display:block;
+        font-size:23px
+      }
+      .trust-item span {
+        font-size:12px;
+        color:var(--muted)
+      }
+      .section {
+        padding:105px 0
+      }
+      .section.alt {
+        background:var(--paper)
+      }
+      .section-head {
+        text-align:center;
+        max-width:720px;
+        margin:0 auto 52px
+      }
+      .section-head h2 {
+        font-size:clamp(32px,4vw,48px);
+        letter-spacing:-.035em
+      }
+      .section-head p {
+        color:var(--muted);
+        margin:16px auto 0
+      }
+      .chips {
+        display:flex;
+        justify-content:center;
+        gap:9px;
+        flex-wrap:wrap;
+        margin-top:20px
+      }
+      .chip {
+        padding:8px 13px;
+        border-radius:99px;
+        background:#fff;
+        border:1px solid var(--line);
+        font-size:12px;
+        color:var(--brand2);
+        font-weight:700
+      }
+      .service-grid {
+        display:grid;
+        grid-template-columns:repeat(4,1fr);
+        gap:18px
+      }
+      .service {
+        border:1px solid var(--line);
+        background:#fff;
+        border-radius:var(--radius);
+        padding:27px;
+        min-height:205px;
+        transition:.25s;
+        box-shadow:0 7px 25px rgba(23,49,43,.04)
+      }
+      .service:hover {
+        transform:translateY(-6px);
+        box-shadow:var(--shadow);
+        border-color:#c5d8d2
+      }
+      .icon {
+        width:48px;
+        height:48px;
+        border-radius:15px;
+        background:var(--mint);
+        display:grid;
+        place-items:center;
+        color:var(--brand);
+        font-size:22px;
+        margin-bottom:24px
+      }
+      .service h3 {
+        font-size:18px
+      }
+      .service p {
+        font-size:13px;
+        color:var(--muted);
+        margin:10px 0 0
+      }
+      .split {
+        display:grid;
+        grid-template-columns:.9fr 1.1fr;
+        gap:70px;
+        align-items:center
+      }
+      .photo {
+        height:550px;
+        border-radius:30px;
+        overflow:hidden;
+        background:var(--mint);
+        box-shadow:var(--shadow)
+      }
+      .photo img {
+        width:100%;
+        height:100%;
+        object-fit:cover
+      }
+      .copy h2 {
+        font-size:clamp(34px,4vw,52px);
+        letter-spacing:-.04em
+      }
+      .copy>p {
+        color:var(--muted);
+        font-size:16px
+      }
+      .checks {
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:12px;
+        margin:25px 0
+      }
+      .check {
+        padding:15px;
+        border:1px solid var(--line);
+        border-radius:15px;
+        background:#fff;
+        font-weight:700;
+        font-size:13px
+      }
+      .check:before {
+        content:"✓";
+        color:var(--gold);
+        margin-right:9px
+      }
+      .doctor {
+        display:grid;
+        grid-template-columns:.85fr 1.15fr;
+        gap:70px;
+        align-items:center
+      }
+      .doctor-img {
+        height:540px;
+        border-radius:30px;
+        overflow:hidden;
+        background:var(--mint)
+      }
+      .doctor-img img {
+        width:100%;
+        height:100%;
+        object-fit:cover
+      }
+      .credentials {
+        display:flex;
+        gap:9px;
+        flex-wrap:wrap;
+        margin:20px 0
+      }
+      .badge {
+        background:var(--mint);
+        border-radius:99px;
+        padding:8px 12px;
+        font-size:11px;
+        font-weight:800;
+        color:var(--brand2)
+      }
+      .quote {
+        border-left:3px solid var(--gold);
+        padding:14px 18px;
+        margin:24px 0;
+        color:var(--brand);
+        font-weight:700;
+        background:#fbfaf6;
+        border-radius:0 12px 12px 0
+      }
+      .team-grid {
+        display:grid;
+        grid-template-columns:repeat(4,1fr);
+        gap:18px
+      }
+      .person {
+        background:#fff;
+        border:1px solid var(--line);
+        border-radius:20px;
+        overflow:hidden
+      }
+      .person .pic {
+        height:260px;
+        background:linear-gradient(145deg,#dce9e5,#f5f8f7);
+        display:grid;
+        place-items:center;
+        color:var(--brand);
+        font-size:54px
+      }
+      .person-body {
+        padding:20px
+      }
+      .person h3 {
+        font-size:18px
+      }
+      .person p {
+        font-size:12px;
+        color:var(--muted);
+        margin:7px 0 0
+      }
+      .cta {
+        background:var(--dark);
+        color:#fff;
+        border-radius:34px;
+        padding:64px;
+        display:grid;
+        grid-template-columns:1.2fr .8fr;
+        gap:40px;
+        align-items:center;
+        position:relative;
+        overflow:hidden
+      }
+      .cta:after {
+        content:"";
+        position:absolute;
+        width:330px;
+        height:330px;
+        border:1px solid rgba(255,255,255,.1);
+        border-radius:50%;
+        right:-90px;
+        top:-120px
+      }
+      .cta h2 {
+        font-size:clamp(32px,4vw,52px);
+        letter-spacing:-.04em
+      }
+      .cta p {
+        color:#bdcec8;
+        max-width:600px
+      }
+      .cta .actions {
+        justify-content:flex-end;
+        position:relative;
+        z-index:2
+      }
+      .testimonials {
+        display:grid;
+        grid-template-columns:repeat(3,1fr);
+        gap:18px
+      }
+      .review {
+        padding:26px;
+        border:1px solid var(--line);
+        border-radius:20px;
+        background:#fff
+      }
+      .stars {
+        color:#C8A45D;
+        letter-spacing:3px
+      }
+      .review p {
+        font-size:14px;
+        color:var(--muted)
+      }
+      .review strong {
+        font-size:13px
+      }
+      .location {
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:20px
+      }
+      .contact-card {
+        background:var(--paper);
+        border:1px solid var(--line);
+        border-radius:25px;
+        padding:30px
+      }
+      .contact-row {
+        display:flex;
+        gap:15px;
+        margin:20px 0
+      }
+      .contact-row .ci {
+        width:42px;
+        height:42px;
+        border-radius:12px;
+        background:#fff;
+        display:grid;
+        place-items:center;
+        color:var(--brand);
+        flex:0 0 auto
+      }
+      .contact-row small {
+        display:block;
+        color:var(--muted);
+        font-size:11px;
+        text-transform:uppercase;
+        letter-spacing:.1em;
+        font-weight:800
+      }
+      .map {
+        min-height:380px;
+        border-radius:25px;
+        background:linear-gradient(135deg,#dbe8e4,#f5f8f7);
+        display:grid;
+        place-items:center;
+        text-align:center;
+        padding:30px;
+        border:1px solid var(--line)
+      }
+      .map .pin {
+        font-size:48px
+      }
+      footer {
+        background:#102720;
+        color:#b9cac4;
+        padding:60px 0 22px
+      }
+      .foot-grid {
+        display:grid;
+        grid-template-columns:1.5fr 1fr 1fr;
+        gap:40px
+      }
+      .foot-brand {
+        color:#fff;
+        font-size:22px;
+        font-family:Manrope;
+        font-weight:800
+      }
+      .foot h4 {
+        color:#fff;
+        margin-bottom:15px
+      }
+      .foot a {
+        display:block;
+        font-size:13px;
+        margin:9px 0
+      }
+      .copyright {
+        border-top:1px solid rgba(255,255,255,.1);
+        margin-top:45px;
+        padding-top:20px;
+        font-size:11px;
+        display:flex;
+        justify-content:space-between;
+        gap:20px
+      }
+      .modal {
+        position:fixed;
+        inset:0;
+        background:rgba(9,25,21,.68);
+        backdrop-filter:blur(7px);
+        display:none;
+        align-items:center;
+        justify-content:center;
+        padding:20px;
+        z-index:100
+      }
+      .modal.open {
+        display:flex
+      }
+      .modal-box {
+        width:min(540px,100%);
+        background:#fff;
+        border-radius:25px;
+        padding:30px;
+        position:relative;
+        box-shadow:0 30px 100px rgba(0,0,0,.25)
+      }
+      .close {
+        position:absolute;
+        right:15px;
+        top:12px;
+        width:36px;
+        height:36px;
+        border-radius:50%;
+        border:0;
+        background:#eef3f1;
+        font-size:21px;
+        cursor:pointer
+      }
+      .modal h3 {
+        font-size:27px
+      }
+      .modal p {
+        color:var(--muted);
+        font-size:13px
+      }
+      .form {
+        display:grid;
+        gap:12px;
+        margin-top:20px
+      }
+      .form input,.form select,.form textarea {
+        width:100%;
+        padding:13px 14px;
+        border:1px solid var(--line);
+        border-radius:12px;
+        font:inherit;
+        outline:none
+      }
+      .form input:focus,.form select:focus,.form textarea:focus {
+        border-color:var(--brand2)
+      }
+      .form textarea {
+        min-height:90px;
+        resize:vertical
+      }
+      .reveal {
+        opacity:0;
+        transform:translateY(22px);
+        transition:.7s ease
+      }
+      .reveal.show {
+        opacity:1;
+        transform:none
+      }
+      /* ===== ADVANCED INTERACTIONS / HOVER SYSTEM ===== */ * {
+        --ease:cubic-bezier(.16,1,.3,1)
+      }
+      .btn,.service,.person,.review,.photo,.doctor-img,.hero-img,.contact-card,.map,.chip, .logo,.menu a {
+        transition:transform .35s var(--ease),box-shadow .35s var(--ease), background-color .35s var(--ease),border-color .35s var(--ease),color .35s var(--ease), filter .35s var(--ease)
+      }
+      .btn {
+        position:relative;
+        overflow:hidden
+      }
+      .btn::before {
+        content:"";
+        position:absolute;
+        inset:0;
+        background:linear-gradient(110deg,transparent 25%,rgba(255,255,255,.22) 50%,transparent 75%);
+        transform:translateX(-120%);
+        transition:transform .65s var(--ease)
+      }
+      .btn:hover::before {
+        transform:translateX(120%)
+      }
+      .btn:hover {
+        transform:translateY(-4px) scale(1.015);
+        box-shadow:0 16px 32px rgba(23,49,43,.18)
+      }
+      .btn:active {
+        transform:translateY(-1px) scale(.99)
+      }
+      .menu a {
+        position:relative;
+        padding:8px 0
+      }
+      .menu a::after {
+        content:"";
+        position:absolute;
+        left:0;
+        right:100%;
+        bottom:1px;
+        height:2px;
+        background:#fff;
+        border-radius:9px;
+        transition:right .35s var(--ease)
+      }
+      .menu a:hover::after {
+        right:0
+      }
+      .logo:hover {
+        transform:translateY(-2px);
+        filter:brightness(1.04)
+      }
+      .service,.person,.review {
+        position:relative;
+        overflow:hidden
+      }
+      .service::after,.person::after,.review::after {
+        content:"";
+        position:absolute;
+        inset:0;
+        border-radius:inherit;
+        background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(65,102,92,.10),transparent 38%);
+        opacity:0;
+        transition:opacity .35s ease;
+        pointer-events:none
+      }
+      .service:hover,.person:hover,.review:hover {
+        transform:translateY(-9px);
+        box-shadow:0 22px 55px rgba(23,49,43,.14);
+        border-color:#b8cec7
+      }
+      .service:hover::after,.person:hover::after,.review:hover::after {
+        opacity:1
+      }
+      .icon {
+        transition:transform .4s var(--ease),background .4s ease,color .4s ease
+      }
+      .service:hover .icon {
+        transform:rotate(-8deg) scale(1.12);
+        background:var(--brand);
+        color:#fff
+      }
+      .photo,.doctor-img,.hero-img {
+        position:relative
+      }
+      .photo::after,.doctor-img::after,.hero-img::after {
+        content:"";
+        position:absolute;
+        inset:0;
+        background:linear-gradient(120deg,transparent 25%,rgba(255,255,255,.22),transparent 75%);
+        transform:translateX(-130%);
+        transition:transform .8s var(--ease);
+        pointer-events:none
+      }
+      .photo:hover,.doctor-img:hover,.hero-card:hover .hero-img {
+        transform:translateY(-5px);
+        box-shadow:0 28px 65px rgba(23,49,43,.18)
+      }
+      .photo:hover::after,.doctor-img:hover::after,.hero-card:hover .hero-img::after {
+        transform:translateX(130%)
+      }
+      .photo img,.doctor-img img,.hero-img img {
+        transition:transform .8s var(--ease),filter .5s ease
+      }
+      .photo:hover img,.doctor-img:hover img,.hero-card:hover .hero-img img {
+        transform:scale(1.055);
+        filter:saturate(1.06)
+      }
+      .float-card {
+        transition:transform .4s var(--ease),box-shadow .4s ease
+      }
+      .hero-card:hover .float-card {
+        transform:translateY(-8px);
+        box-shadow:0 24px 55px rgba(23,49,43,.18)
+      }
+      .chip:hover {
+        background:var(--brand);
+        color:#fff;
+        border-color:var(--brand);
+        transform:translateY(-3px);
+        box-shadow:0 10px 22px rgba(44,74,66,.14)
+      }
+      .check {
+        transition:transform .3s var(--ease),background .3s ease,border-color .3s ease
+      }
+      .check:hover {
+        transform:translateX(5px);
+        background:var(--mint);
+        border-color:#bfd3cc
+      }
+      .contact-card:hover,.map:hover {
+        transform:translateY(-6px);
+        box-shadow:var(--shadow)
+      }
+      .contact-row .ci {
+        transition:transform .3s var(--ease),background .3s ease,color .3s ease
+      }
+      .contact-row:hover .ci {
+        transform:scale(1.1) rotate(-4deg);
+        background:var(--brand);
+        color:#fff
+      }
+      a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible {
+        outline:3px solid rgba(200,164,93,.65);
+        outline-offset:3px
+      }
+      /* ===== PREMIUM IMAGE CAROUSEL ===== */ .carousel-wrap {
+        position:relative
+      }
+      .carousel {
+        position:relative;
+        overflow:hidden;
+        border-radius:30px;
+        background:#dfeae6;
+        box-shadow:var(--shadow)
+      }
+      .carousel-track {
+        display:flex;
+        transition:transform .75s var(--ease);
+        will-change:transform
+      }
+      .slide {
+        min-width:100%;
+        height:520px;
+        position:relative;
+        overflow:hidden
+      }
+      .slide img {
+        width:100%;
+        height:100%;
+        object-fit:cover;
+        display:block;
+        transition:transform 1s var(--ease)
+      }
+      .slide:hover img {
+        transform:scale(1.045)
+      }
+      .slide-overlay {
+        position:absolute;
+        inset:auto 0 0;
+        padding:80px 34px 30px;
+        color:#fff;
+        background:linear-gradient(transparent,rgba(10,30,25,.82))
+      }
+      .slide-overlay span {
+        font-size:11px;
+        text-transform:uppercase;
+        letter-spacing:.16em;
+        color:#d8c18d;
+        font-weight:800
+      }
+      .slide-overlay h3 {
+        font-size:28px;
+        margin-top:7px
+      }
+      .carousel-btn {
+        position:absolute;
+        top:50%;
+        transform:translateY(-50%);
+        z-index:3;
+        width:46px;
+        height:46px;
+        border-radius:50%;
+        border:1px solid rgba(255,255,255,.45);
+        background:rgba(23,49,43,.72);
+        color:#fff;
+        display:grid;
+        place-items:center;
+        font-size:22px;
+        cursor:pointer;
+        backdrop-filter:blur(8px);
+        transition:.3s var(--ease)
+      }
+      .carousel-btn:hover {
+        background:#fff;
+        color:var(--brand);
+        transform:translateY(-50%) scale(1.1);
+        box-shadow:0 12px 28px rgba(0,0,0,.2)
+      }
+      .carousel-prev {
+        left:18px
+      }
+      .carousel-next {
+        right:18px
+      }
+      .carousel-dots {
+        display:flex;
+        justify-content:center;
+        gap:8px;
+        margin-top:17px
+      }
+      .carousel-dot {
+        width:8px;
+        height:8px;
+        border:0;
+        border-radius:50%;
+        padding:0;
+        background:#bfd0ca;
+        cursor:pointer;
+        transition:.3s var(--ease)
+      }
+      .carousel-dot.active {
+        width:28px;
+        border-radius:9px;
+        background:var(--brand)
+      }
+      .carousel-caption {
+        position:absolute;
+        left:20px;
+        top:20px;
+        background:rgba(255,255,255,.9);
+        color:var(--brand);
+        padding:9px 13px;
+        border-radius:99px;
+        font-size:11px;
+        font-weight:800;
+        backdrop-filter:blur(8px)
+      }
+      @media(max-width:620px) {
+        .slide {
+          height:390px
+        }
+        .slide-overlay h3 {
+          font-size:22px
+        }
+        .carousel-btn {
+          width:40px;
+          height:40px
+        }
+      }
+      /* =========================================================
+   MAHAKAL CHIRO CARE — ADVANCED FULL-PAGE MOTION SYSTEM
+   ========================================================= */ html {
+        scroll-behavior:smooth
+      }
+      body {
+        overflow-x:hidden
+      }
+      /* Animated ambient background */ body::before {
+        content:"";
+        position:fixed;
+        inset:0;
+        pointer-events:none;
+        z-index:-1;
+        background:     radial-gradient(circle at 10% 20%,rgba(65,102,92,.055),transparent 24%),     radial-gradient(circle at 90% 65%,rgba(200,164,93,.045),transparent 22%);
+        animation:ambientDrift 16s ease-in-out infinite alternate;
+      }
+      @keyframes ambientDrift {
+        0% {
+          transform:scale(1) translate3d(0,0,0)
+        }
+        100% {
+          transform:scale(1.08) translate3d(1.5%,-1%,0)
+        }
+      }
+      /* Scroll progress */ #scrollProgress {
+        position:fixed;
+        top:0;
+        left:0;
+        width:0;
+        height:3px;
+        z-index:9999;
+        background:linear-gradient(90deg,#C8A45D,#41665C,#2C4A42);
+        box-shadow:0 0 14px rgba(200,164,93,.55);
+      }
+      /* Page loader */
+      }
+      /* Section reveal upgrade */ .reveal {
+        opacity:0;
+        transform:translate3d(0,45px,0) scale(.985);
+        filter:blur(5px);
+        transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease);
+      }
+      .reveal.show {
+        opacity:1;
+        transform:none;
+        filter:none
+      }
+      .service.reveal,.person.reveal,.review.reveal {
+        transition-duration:.75s
+      }
+      /* Staggered children */ .service-grid .service:nth-child(1),.team-grid .person:nth-child(1),.testimonials .review:nth-child(1) {
+        transition-delay:.04s
+      }
+      .service-grid .service:nth-child(2),.team-grid .person:nth-child(2),.testimonials .review:nth-child(2) {
+        transition-delay:.10s
+      }
+      .service-grid .service:nth-child(3),.team-grid .person:nth-child(3),.testimonials .review:nth-child(3) {
+        transition-delay:.16s
+      }
+      .service-grid .service:nth-child(4),.team-grid .person:nth-child(4),.testimonials .review:nth-child(4) {
+        transition-delay:.22s
+      }
+      .service-grid .service:nth-child(5) {
+        transition-delay:.28s
+      }
+      .service-grid .service:nth-child(6) {
+        transition-delay:.34s
+      }
+      .service-grid .service:nth-child(7) {
+        transition-delay:.40s
+      }
+      .service-grid .service:nth-child(8) {
+        transition-delay:.46s
+      }
+      .service-grid .service:nth-child(9) {
+        transition-delay:.52s
+      }
+      .service-grid .service:nth-child(10) {
+        transition-delay:.58s
+      }
+      .service-grid .service:nth-child(11) {
+        transition-delay:.64s
+      }
+      .service-grid .service:nth-child(12) {
+        transition-delay:.70s
+      }
+      /* Hero entrance */ .hero .eyebrow {
+        animation:heroUp .9s .15s both
+      }
+      .hero h1 {
+        animation:heroUp 1s .25s both
+      }
+      .hero p {
+        animation:heroUp 1s .36s both
+      }
+      .hero .actions {
+        animation:heroUp 1s .47s both
+      }
+      .hero .hero-note {
+        animation:heroUp 1s .58s both
+      }
+      @keyframes heroUp {
+        from {
+          opacity:0;
+          transform:translateY(28px);
+          filter:blur(5px)
+        }
+        to {
+          opacity:1;
+          transform:none;
+          filter:none
+        }
+      }
+      /* Hero image cinematic motion */ .hero-card {
+        perspective:1000px
+      }
+      .hero-card .hero-img {
+        animation:heroImageIn 1.25s .15s both;
+      }
+      @keyframes heroImageIn {
+        from {
+          opacity:0;
+          transform:translate3d(50px,20px,0) rotateY(-7deg) scale(.94)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      .hero-card::before {
+        content:"";
+        position:absolute;
+        inset:-15%;
+        z-index:0;
+        background:radial-gradient(circle,rgba(200,164,93,.18),transparent 55%);
+        animation:orbFloat 7s ease-in-out infinite alternate;
+      }
+      @keyframes orbFloat {
+        to {
+          transform:translate3d(-30px,20px,0) scale(1.12)
+        }
+      }
+      /* Floating cards */ .float-card {
+        animation:floatCard 4.5s ease-in-out infinite
+      }
+      @keyframes floatCard {
+        0%,100% {
+          transform:translateY(0)
+        }
+        50% {
+          transform:translateY(-12px)
+        }
+      }
+      /* Gold eyebrow shimmer */ .eyebrow::before {
+        position:relative;
+        overflow:hidden
+      }
+      .eyebrow {
+        animation:eyebrowIn .8s both
+      }
+      @keyframes eyebrowIn {
+        from {
+          opacity:0;
+          letter-spacing:.25em
+        }
+        to {
+          opacity:1;
+          letter-spacing:.12em
+        }
+      }
+      /* Trust stats — subtle count/float effect */ .trust-item {
+        transition:transform .4s var(--ease)
+      }
+      .trust-item:hover {
+        transform:translateY(-5px)
+      }
+      .trust-item strong {
+        transition:letter-spacing .4s ease
+      }
+      .trust-item:hover strong {
+        letter-spacing:.02em
+      }
+      /* Section heading hover / scroll feel */ .section-head h2 {
+        transition:transform .5s var(--ease),letter-spacing .5s ease
+      }
+      .section-head:hover h2 {
+        transform:translateY(-2px);
+        letter-spacing:-.045em
+      }
+      /* Magnetic button glow */ .btn-primary {
+        box-shadow:0 10px 25px rgba(44,74,66,.18),0 0 0 rgba(200,164,93,0);
+      }
+      .btn-primary:hover {
+        box-shadow:0 18px 38px rgba(44,74,66,.24),0 0 28px rgba(200,164,93,.12);
+      }
+      /* Image reveal overlay */ .photo,.doctor-img,.hero-img,.carousel {
+        clip-path:inset(0 round 30px);
+      }
+      .photo img,.doctor-img img,.hero-img img {
+        will-change:transform
+      }
+      /* Parallax-ready elements */ [data-parallax] {
+        will-change:transform
+      }
+      /* Horizontal marquee between sections */ .motion-marquee {
+        overflow:hidden;
+        background:var(--brand);
+        color:#fff;
+        border-block:1px solid rgba(255,255,255,.08);
+        white-space:nowrap;
+        padding:15px 0;
+      }
+      .motion-track {
+        display:inline-flex;
+        align-items:center;
+        gap:34px;
+        min-width:max-content;
+        animation:marquee 24s linear infinite;
+      }
+      .motion-track span {
+        font-family:Manrope;
+        font-weight:800;
+        font-size:12px;
+        letter-spacing:.13em;
+        text-transform:uppercase
+      }
+      .motion-track i {
+        font-style:normal;
+        color:#C8A45D;
+        font-size:18px
+      }
+      @keyframes marquee {
+        to {
+          transform:translateX(-50%)
+        }
+      }
+      /* Cursor glow */ #cursorGlow {
+        position:fixed;
+        width:230px;
+        height:230px;
+        border-radius:50%;
+        pointer-events:none;
+        z-index:0;
+        background:radial-gradient(circle,rgba(65,102,92,.075),transparent 68%);
+        transform:translate(-50%,-50%);
+        mix-blend-mode:multiply;
+        transition:opacity .3s ease;
+      }
+      @media(max-width:800px) {
+        #cursorGlow {
+          display:none
+        }
+      }
+      /* Floating WhatsApp CTA */ .floating-wa {
+        position:fixed;
+        right:22px;
+        bottom:22px;
+        z-index:90;
+        width:58px;
+        height:58px;
+        border-radius:50%;
+        display:grid;
+        place-items:center;
+        background:#1f8f57;
+        color:#fff;
+        font-size:25px;
+        box-shadow:0 12px 30px rgba(31,143,87,.28);
+        animation:waPulse 2.2s infinite;
+      }
+      .floating-wa::after {
+        content:"";
+        position:absolute;
+        inset:-7px;
+        border:1px solid rgba(31,143,87,.35);
+        border-radius:50%;
+        animation:waRing 2.2s infinite;
+      }
+      .floating-wa:hover {
+        transform:scale(1.12);
+        animation-play-state:paused
+      }
+      @keyframes waPulse {
+        0%,100% {
+          box-shadow:0 12px 30px rgba(31,143,87,.28)
+        }
+        50% {
+          box-shadow:0 15px 40px rgba(31,143,87,.48)
+        }
+      }
+      @keyframes waRing {
+        0% {
+          transform:scale(.85);
+          opacity:.8
+        }
+        100% {
+          transform:scale(1.35);
+          opacity:0
+        }
+      }
+      /* Modal entrance */ .modal-box {
+        animation:modalIn .5s var(--ease)
+      }
+      @keyframes modalIn {
+        from {
+          opacity:0;
+          transform:translateY(35px) scale(.94);
+          filter:blur(4px)
+        }
+        to {
+          opacity:1;
+          transform:none;
+          filter:none
+        }
+      }
+      /* Mobile menu animation */ @media(max-width:980px) {
+        .menu.mobile-open {
+          display:flex;
+          position:absolute;
+          left:15px;
+          right:15px;
+          top:73px;
+          flex-direction:column;
+          align-items:stretch;
+          gap:3px;
+          padding:14px;
+          background:var(--dark);
+          border-radius:18px;
+          box-shadow:0 22px 45px rgba(0,0,0,.2);
+          animation:menuDrop .4s var(--ease);
+        }
+        .menu.mobile-open a {
+          padding:11px 13px;
+          border-radius:10px
+        }
+        .menu.mobile-open .btn {
+          margin-top:8px
+        }
+      }
+      @keyframes menuDrop {
+        from {
+          opacity:0;
+          transform:translateY(-12px) scale(.97)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      /* Accessibility */ @media(prefers-reduced-motion:reduce) {
+        *,*::before,*::after {
+          animation-duration:.001ms!important;
+          animation-iteration-count:1!important;
+          scroll-behavior:auto!important;
+          transition-duration:.001ms!important
+        }
+        .reveal {
+          opacity:1!important;
+          transform:none!important;
+          filter:none!important
+        }
+      }
+      @media(max-width:980px) {
+        .menu {
+          display:none
+        }
+        .mobile {
+          display:block
+        }
+        .hero-grid,.split,.doctor,.cta {
+          grid-template-columns:1fr
+        }
+        .hero-grid {
+          padding:55px 0
+        }
+        .hero-card {
+          order:-1
+        }
+        .hero-img {
+          height:420px
+        }
+        .float-card {
+          left:15px
+        }
+        .service-grid {
+          grid-template-columns:repeat(2,1fr)
+        }
+        .team-grid {
+          grid-template-columns:repeat(2,1fr)
+        }
+        .cta .actions {
+          justify-content:flex-start
+        }
+        .trustin {
+          grid-template-columns:repeat(2,1fr);
+          gap:20px
+        }
+        .trust-item:nth-child(2) {
+          border:0
+        }
+        .location {
+          grid-template-columns:1fr
+        }
+        .foot-grid {
+          grid-template-columns:1fr 1fr
+        }
+      }
+      @media(max-width:620px) {
+        .container {
+          width:min(var(--max),calc(100% - 28px))
+        }
+        .official-logo {
+          width:205px
+        }
+        .topbar .container {
+          font-size:11px
+        }
+        .topbar .container span:last-child {
+          display:none
+        }
+        .navin {
+          height:68px
+        }
+        .hero h1 {
+          font-size:42px
+        }
+        .hero p {
+          font-size:16px
+        }
+        .hero-img {
+          height:350px;
+          border-radius:24px
+        }
+        .section {
+          padding:75px 0
+        }
+        .service-grid,.team-grid,.testimonials,.checks {
+          grid-template-columns:1fr
+        }
+        .doctor-img,.photo {
+          height:390px
+        }
+        .cta {
+          padding:36px 25px;
+          border-radius:25px
+        }
+        .foot-grid {
+          grid-template-columns:1fr
+        }
+        .copyright {
+          flex-direction:column
+        }
+        .btn {
+          padding:12px 17px
+        }
+      }
+      /* ===== PERFORMANCE MODE ===== */ section {
+        content-visibility:auto;
+        contain-intrinsic-size:760px
+      }
+      .nav {
+        backdrop-filter:none;
+        -webkit-backdrop-filter:none
+      }
+      body::before {
+        animation:none
+      }
+      #cursorGlow {
+        display:none
+      }
+      @media(max-width:800px) {
+        .reveal {
+          filter:none
+        }
+      }
+      /* ===== FULL PAGE PREMIUM ANIMATION — NO LOADER ===== */ :root {
+        --motion:cubic-bezier(.16,1,.3,1)
+      }
+      .hero,.trust,.section,.motion-marquee,.footer {
+        animation:sectionRise .9s var(--motion) both
+      }
+      .hero {
+        animation-delay:.05s
+      }
+      .trust {
+        animation-delay:.12s
+      }
+      #gallery {
+        animation-delay:.18s
+      }
+      #about {
+        animation-delay:.24s
+      }
+      #treatments {
+        animation-delay:.30s
+      }
+      #doctor {
+        animation-delay:.36s
+      }
+      #reviews {
+        animation-delay:.42s
+      }
+      #contact {
+        animation-delay:.48s
+      }
+      @keyframes sectionRise {
+        from {
+          opacity:0;
+          transform:translateY(22px)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      .hero-card {
+        animation:heroFloat 7s ease-in-out infinite alternate
+      }
+      @keyframes heroFloat {
+        0% {
+          transform:translate3d(0,0,0)
+        }
+        100% {
+          transform:translate3d(0,-7px,0)
+        }
+      }
+      .hero::before {
+        content:"";
+        position:absolute;
+        width:420px;
+        height:420px;
+        right:-130px;
+        top:-120px;
+        border-radius:50%;
+        pointer-events:none;
+        background:radial-gradient(circle,rgba(65,102,92,.13),transparent 68%);
+        animation:glowMove 8s ease-in-out infinite alternate
+      }
+      @keyframes glowMove {
+        0% {
+          transform:scale(.85);
+          opacity:.55
+        }
+        100% {
+          transform:scale(1.18) translate(-35px,30px);
+          opacity:1
+        }
+      }
+      .section-head h2 {
+        position:relative
+      }
+      .section-head h2::after {
+        content:"";
+        display:block;
+        width:0;
+        height:3px;
+        margin-top:12px;
+        border-radius:5px;
+        background:linear-gradient(90deg,var(--gold),var(--brand));
+        transition:width 1s var(--motion)
+      }
+      .section-head:hover h2::after {
+        width:85px
+      }
+      .service:hover .icon {
+        animation:iconPop .55s var(--motion)
+      }
+      @keyframes iconPop {
+        0% {
+          transform:scale(1)
+        }
+        55% {
+          transform:scale(1.18) rotate(-8deg)
+        }
+        100% {
+          transform:scale(1.1) rotate(-4deg)
+        }
+      }
+      .photo,.doctor-img,.hero-img {
+        overflow:hidden
+      }
+      .photo::before,.doctor-img::before,.hero-img::before {
+        content:"";
+        position:absolute;
+        inset:0;
+        z-index:2;
+        pointer-events:none;
+        background:linear-gradient(110deg,transparent 20%,rgba(255,255,255,.28) 48%,transparent 72%);
+        transform:translateX(-125%)
+      }
+      .photo:hover::before,.doctor-img:hover::before,.hero-img:hover::before {
+        transform:translateX(125%);
+        transition:transform .9s var(--motion)
+      }
+      .review:hover {
+        transform:translateY(-10px) scale(1.01)
+      }
+      .trust-item strong {
+        display:inline-block
+      }
+      .trust-item:hover strong {
+        animation:numberPulse .65s var(--motion)
+      }
+      @keyframes numberPulse {
+        50% {
+          transform:scale(1.08)
+        }
+      }
+      .motion-marquee {
+        position:relative
+      }
+      .contact-row {
+        transition:transform .4s var(--motion)
+      }
+      .contact-row:hover {
+        transform:translateX(7px)
+      }
+      .floating-wa {
+        animation:waFloat 3.2s ease-in-out infinite
+      }
+      @keyframes waFloat {
+        0%,100% {
+          transform:translateY(0)
+        }
+        50% {
+          transform:translateY(-7px)
+        }
+      }
+      .floating-wa:hover {
+        animation-play-state:paused;
+        transform:scale(1.1)
+      }
+      .carousel {
+        transform:translateZ(0)
+      }
+      .slide img {
+        will-change:transform
+      }
+      .carousel:hover .slide img {
+        transform:scale(1.025)
+      }
+      .reveal {
+        transition:opacity .8s var(--motion),transform .8s var(--motion)
+      }
+      .reveal:not(.show) {
+        opacity:0;
+        transform:translateY(28px)
+      }
+      .reveal.show {
+        opacity:1;
+        transform:none
+      }
+      @media(prefers-reduced-motion:reduce) {
+        .hero,.trust,.section,.motion-marquee,.footer,.hero-card,.floating-wa,.hero::before {
+          animation:none!important
+        }
+        .reveal {
+          opacity:1!important;
+          transform:none!important
+        }
+      }
+      /* ============================================================
+   MAHAKAL CHIRO CARE — ULTRA MOTION UI
+   Every major text, component, card, image, button & section
+   gets its own lightweight animation. NO LOADER.
+   ============================================================ */  /* ---------- GLOBAL ---------- */ body {
+        perspective:1200px
+      }
+      main {
+        overflow:clip
+      }
+      .hero,.section,.trust,.motion-marquee,.footer {
+        position:relative
+      }
+      h1,h2,h3,h4,p,.eyebrow,.section-head,.hero-note,.actions,.check,.chip, .trust-item,.service,.person,.review,.contact-row,.contact-card,.map, .photo,.doctor-img,.hero-img,.float-card,.btn,.carousel,.carousel-caption {
+        will-change:transform,opacity;
+      }
+      /* ---------- TEXT REVEAL: each text block ---------- */ .hero h1 span,.hero h1 {
+        background:linear-gradient(90deg,currentColor 0%,currentColor 45%,rgba(255,255,255,.55) 50%,currentColor 55%,currentColor 100%);
+        background-size:250% 100%;
+        -webkit-background-clip:text;
+        background-clip:text;
+        animation:textShimmer 7s ease-in-out infinite;
+      }
+      @keyframes textShimmer {
+        0%,70%,100% {
+          background-position:200% 0
+        }
+        85% {
+          background-position:-20% 0
+        }
+      }
+      .hero p,.section-head p,.hero-note {
+        animation:textRise .85s var(--motion) both;
+      }
+      .hero p {
+        animation-delay:.25s
+      }
+      .hero-note {
+        animation-delay:.55s
+      }
+      @keyframes textRise {
+        from {
+          opacity:0;
+          transform:translateY(18px);
+          filter:blur(3px)
+        }
+        to {
+          opacity:1;
+          transform:none;
+          filter:none
+        }
+      }
+      .eyebrow {
+        position:relative;
+        display:inline-flex;
+        overflow:hidden;
+        animation:eyebrowSlide .8s var(--motion) both;
+      }
+      .eyebrow::after {
+        content:"";
+        position:absolute;
+        left:-110%;
+        top:0;
+        width:65%;
+        height:100%;
+        background:linear-gradient(90deg,transparent,rgba(255,255,255,.65),transparent);
+        transform:skewX(-20deg);
+        animation:eyebrowSweep 4.5s ease-in-out infinite;
+      }
+      @keyframes eyebrowSlide {
+        from {
+          opacity:0;
+          transform:translateX(-18px);
+          letter-spacing:.22em
+        }
+        to {
+          opacity:1;
+          transform:none;
+          letter-spacing:.12em
+        }
+      }
+      @keyframes eyebrowSweep {
+        0%,55% {
+          left:-110%
+        }
+        75%,100% {
+          left:150%
+        }
+      }
+      .section-head h2 {
+        animation:headingReveal 1s var(--motion) both;
+      }
+      @keyframes headingReveal {
+        from {
+          opacity:0;
+          transform:translateY(24px) scale(.97)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      /* ---------- WORD / ICON DETAILS ---------- */ .section-head h2:hover,.hero h1:hover {
+        transform:translateY(-3px);
+        transition:transform .45s var(--motion)
+      }
+      .section-head p:hover,.hero p:hover {
+        transform:translateX(4px);
+        transition:transform .4s var(--motion)
+      }
+      strong,small {
+        transition:letter-spacing .35s ease,transform .35s var(--motion)
+      }
+      strong:hover,small:hover {
+        letter-spacing:.02em
+      }
+      /* ---------- TRUST ITEMS — EACH ITEM ---------- */ .trust-item {
+        opacity:0;
+        animation:itemPop .75s var(--motion) forwards;
+      }
+      .trust-item:nth-child(1) {
+        animation-delay:.15s
+      }
+      .trust-item:nth-child(2) {
+        animation-delay:.23s
+      }
+      .trust-item:nth-child(3) {
+        animation-delay:.31s
+      }
+      .trust-item:nth-child(4) {
+        animation-delay:.39s
+      }
+      @keyframes itemPop {
+        from {
+          opacity:0;
+          transform:translateY(20px) scale(.94)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      .trust-item strong {
+        transition:transform .4s var(--motion),text-shadow .4s ease
+      }
+      .trust-item:hover strong {
+        transform:translateY(-3px) scale(1.08);
+        text-shadow:0 8px 20px rgba(44,74,66,.18)
+      }
+      /* ---------- BUTTONS — EVERY BUTTON ---------- */ .btn {
+        overflow:hidden;
+        isolation:isolate;
+      }
+      .btn::before {
+        content:"";
+        position:absolute;
+        inset:0;
+        z-index:-1;
+        background:linear-gradient(110deg,transparent 15%,rgba(255,255,255,.28) 48%,transparent 80%);
+        transform:translateX(-130%);
+        transition:transform .75s var(--motion);
+      }
+      .btn:hover::before {
+        transform:translateX(130%)
+      }
+      .btn::after {
+        content:"";
+        position:absolute;
+        width:8px;
+        height:8px;
+        border-radius:50%;
+        left:50%;
+        top:50%;
+        background:rgba(255,255,255,.65);
+        transform:translate(-50%,-50%) scale(0);
+        opacity:0;
+      }
+      .btn:active::after {
+        animation:buttonRipple .45s ease-out
+      }
+      @keyframes buttonRipple {
+        0% {
+          transform:translate(-50%,-50%) scale(0);
+          opacity:.65
+        }
+        100% {
+          transform:translate(-50%,-50%) scale(24);
+          opacity:0
+        }
+      }
+      /* ---------- SERVICE CARDS — INDIVIDUAL STAGGER ---------- */ .service {
+        animation:cardEntrance .8s var(--motion) both;
+      }
+      .service:nth-child(1) {
+        animation-delay:.05s
+      }
+      .service:nth-child(2) {
+        animation-delay:.10s
+      }
+      .service:nth-child(3) {
+        animation-delay:.15s
+      }
+      .service:nth-child(4) {
+        animation-delay:.20s
+      }
+      .service:nth-child(5) {
+        animation-delay:.25s
+      }
+      .service:nth-child(6) {
+        animation-delay:.30s
+      }
+      .service:nth-child(7) {
+        animation-delay:.35s
+      }
+      .service:nth-child(8) {
+        animation-delay:.40s
+      }
+      .service:nth-child(9) {
+        animation-delay:.45s
+      }
+      .service:nth-child(10) {
+        animation-delay:.50s
+      }
+      .service:nth-child(11) {
+        animation-delay:.55s
+      }
+      .service:nth-child(12) {
+        animation-delay:.60s
+      }
+      @keyframes cardEntrance {
+        from {
+          opacity:0;
+          transform:translateY(32px) scale(.96) rotateX(5deg)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      .service::before {
+        content:"";
+        position:absolute;
+        left:0;
+        top:0;
+        width:100%;
+        height:2px;
+        background:linear-gradient(90deg,transparent,var(--gold),transparent);
+        transform:scaleX(0);
+        transform-origin:center;
+        transition:transform .6s var(--motion);
+      }
+      .service:hover::before {
+        transform:scaleX(1)
+      }
+      .service .icon {
+        transition:transform .55s var(--motion),box-shadow .55s ease
+      }
+      .service:hover .icon {
+        transform:translateY(-5px) rotate(-7deg) scale(1.13);
+        box-shadow:0 12px 28px rgba(44,74,66,.18)
+      }
+      .service h3 {
+        transition:transform .4s var(--motion),color .3s ease
+      }
+      .service:hover h3 {
+        transform:translateX(4px);
+        color:var(--brand2)
+      }
+      .service p {
+        transition:transform .4s var(--motion)
+      }
+      .service:hover p {
+        transform:translateX(3px)
+      }
+      /* ---------- CHIPS / CHECKLIST ITEMS ---------- */ .chip {
+        animation:chipIn .65s var(--motion) both
+      }
+      .chip:nth-child(1) {
+        animation-delay:.05s
+      }
+      .chip:nth-child(2) {
+        animation-delay:.10s
+      }
+      .chip:nth-child(3) {
+        animation-delay:.15s
+      }
+      .chip:nth-child(4) {
+        animation-delay:.20s
+      }
+      @keyframes chipIn {
+        from {
+          opacity:0;
+          transform:scale(.8) translateY(12px)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      .chip:hover {
+        transform:translateY(-5px) scale(1.04);
+        box-shadow:0 12px 25px rgba(44,74,66,.14)
+      }
+      .check {
+        animation:checkIn .7s var(--motion) both
+      }
+      .check:nth-child(1) {
+        animation-delay:.08s
+      }
+      .check:nth-child(2) {
+        animation-delay:.16s
+      }
+      .check:nth-child(3) {
+        animation-delay:.24s
+      }
+      .check:nth-child(4) {
+        animation-delay:.32s
+      }
+      @keyframes checkIn {
+        from {
+          opacity:0;
+          transform:translateX(-18px)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      .check:hover {
+        transform:translateX(8px)
+      }
+      /* ---------- DOCTOR / PERSON CARDS ---------- */ .person {
+        animation:personIn .85s var(--motion) both
+      }
+      .person:nth-child(1) {
+        animation-delay:.08s
+      }
+      .person:nth-child(2) {
+        animation-delay:.18s
+      }
+      .person:nth-child(3) {
+        animation-delay:.28s
+      }
+      .person:nth-child(4) {
+        animation-delay:.38s
+      }
+      @keyframes personIn {
+        from {
+          opacity:0;
+          transform:translateY(35px) scale(.97)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      .person img {
+        transition:transform .9s var(--motion),filter .5s ease
+      }
+      .person:hover img {
+        transform:scale(1.07);
+        filter:saturate(1.08)
+      }
+      .person h3 {
+        transition:transform .45s var(--motion)
+      }
+      .person:hover h3 {
+        transform:translateY(-3px)
+      }
+      .person p {
+        transition:transform .45s var(--motion)
+      }
+      .person:hover p {
+        transform:translateY(-2px)
+      }
+      /* ---------- REVIEWS — EACH REVIEW ---------- */ .review {
+        animation:reviewIn .8s var(--motion) both
+      }
+      .review:nth-child(1) {
+        animation-delay:.10s
+      }
+      .review:nth-child(2) {
+        animation-delay:.22s
+      }
+      .review:nth-child(3) {
+        animation-delay:.34s
+      }
+      .review:nth-child(4) {
+        animation-delay:.46s
+      }
+      @keyframes reviewIn {
+        from {
+          opacity:0;
+          transform:translateY(28px) rotateX(4deg)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      .review::before {
+        content:"“";
+        position:absolute;
+        right:18px;
+        top:-2px;
+        font-size:80px;
+        line-height:1;
+        color:rgba(200,164,93,.12);
+        transition:transform .6s var(--motion),color .4s ease;
+      }
+      .review:hover::before {
+        transform:translateY(-7px) rotate(-8deg);
+        color:rgba(200,164,93,.25)
+      }
+      .review p {
+        transition:transform .45s var(--motion)
+      }
+      .review:hover p {
+        transform:translateY(-2px)
+      }
+      /* ---------- ALL IMAGE CONTAINERS ---------- */ .photo,.doctor-img,.hero-img,.map,.carousel {
+        position:relative;
+        overflow:hidden;
+      }
+      .photo img,.doctor-img img,.hero-img img,.map img {
+        transition:transform 1s var(--motion),filter .7s ease;
+      }
+      .photo:hover img,.doctor-img:hover img,.hero-img:hover img,.map:hover img {
+        transform:scale(1.06);
+        filter:saturate(1.08) contrast(1.02);
+      }
+      .photo::after,.doctor-img::after,.hero-img::after,.map::after {
+        content:"";
+        position:absolute;
+        inset:0;
+        pointer-events:none;
+        background:linear-gradient(115deg,transparent 25%,rgba(255,255,255,.30) 50%,transparent 75%);
+        transform:translateX(-130%);
+        transition:transform .9s var(--motion);
+      }
+      .photo:hover::after,.doctor-img:hover::after,.hero-img:hover::after,.map:hover::after {
+        transform:translateX(130%);
+      }
+      /* ---------- HERO — LAYERED FLOAT ---------- */ .hero .container {
+        position:relative
+      }
+      .hero .hero-copy {
+        animation:heroCopyIn 1s var(--motion) both
+      }
+      @keyframes heroCopyIn {
+        from {
+          opacity:0;
+          transform:translateX(-35px)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      .hero-card {
+        animation:heroCardFloat 6s ease-in-out infinite alternate;
+        transform-origin:center;
+      }
+      @keyframes heroCardFloat {
+        0% {
+          transform:translateY(0) rotate(.1deg)
+        }
+        100% {
+          transform:translateY(-8px) rotate(-.25deg)
+        }
+      }
+      .float-card {
+        animation:floatBadge 4s ease-in-out infinite
+      }
+      .float-card:nth-child(2) {
+        animation-delay:-1.6s
+      }
+      @keyframes floatBadge {
+        0%,100% {
+          transform:translateY(0)
+        }
+        50% {
+          transform:translateY(-10px)
+        }
+      }
+      /* ---------- CAROUSEL ---------- */ .carousel .slide {
+        animation:none
+      }
+      .carousel-caption {
+        animation:captionFloat 3.8s ease-in-out infinite
+      }
+      @keyframes captionFloat {
+        0%,100% {
+          transform:translateY(0)
+        }
+        50% {
+          transform:translateY(-4px)
+        }
+      }
+      .carousel-btn {
+        transition:transform .35s var(--motion),background .35s ease,color .35s ease
+      }
+      .carousel-btn:hover {
+        transform:translateY(-50%) scale(1.12) rotate(2deg)
+      }
+      .carousel-dot {
+        transition:transform .35s var(--motion),width .35s ease
+      }
+      .carousel-dot:hover {
+        transform:scale(1.35)
+      }
+      .carousel-dot.active {
+        animation:dotPulse 2s ease-in-out infinite
+      }
+      @keyframes dotPulse {
+        50% {
+          box-shadow:0 0 0 5px rgba(44,74,66,.08)
+        }
+      }
+      /* ---------- CONTACT / MAP ---------- */ .contact-card,.map {
+        animation:contactIn .9s var(--motion) both
+      }
+      @keyframes contactIn {
+        from {
+          opacity:0;
+          transform:translateY(30px)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      .contact-row {
+        position:relative
+      }
+      .contact-row::after {
+        content:"";
+        position:absolute;
+        left:0;
+        bottom:-1px;
+        width:0;
+        height:1px;
+        background:var(--gold);
+        transition:width .55s var(--motion)
+      }
+      .contact-row:hover::after {
+        width:100%
+      }
+      .contact-row .ci {
+        transition:transform .45s var(--motion),background .4s ease
+      }
+      .contact-row:hover .ci {
+        transform:rotate(-8deg) scale(1.12)
+      }
+      /* ---------- FOOTER ---------- */ .footer {
+        animation:footerIn 1s var(--motion) both
+      }
+      .footer a {
+        position:relative;
+        transition:transform .35s var(--motion),color .3s ease
+      }
+      .footer a:hover {
+        transform:translateX(4px)
+      }
+      @keyframes footerIn {
+        from {
+          opacity:0;
+          transform:translateY(24px)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      /* ---------- FLOATING WHATSAPP ---------- */ .floating-wa {
+        animation:waFloat 3s ease-in-out infinite,waGlow 2.4s ease-in-out infinite
+      }
+      @keyframes waGlow {
+        50% {
+          box-shadow:0 0 0 9px rgba(31,143,87,.08),0 16px 38px rgba(31,143,87,.35)
+        }
+      }
+      /* ---------- MARQUEE ---------- */ .motion-track {
+        animation-duration:30s
+      }
+      .motion-track span {
+        transition:transform .35s ease,color .35s ease
+      }
+      .motion-track span:hover {
+        transform:scale(1.05);
+        color:#fff
+      }
+      /* ---------- SCROLL REVEAL WITH PER-ELEMENT DELAY ---------- */ .reveal {
+        transition:opacity .8s var(--motion),transform .8s var(--motion),filter .8s ease
+      }
+      .reveal:not(.show) {
+        opacity:0;
+        transform:translateY(34px) scale(.985);
+        filter:blur(2px)
+      }
+      .reveal.show {
+        opacity:1;
+        transform:none;
+        filter:none
+      }
+      /* ---------- RESPONSIVE / LOW POWER ---------- */ @media(max-width:800px) {
+        .hero-card {
+          animation:heroCardFloatMobile 6s ease-in-out infinite alternate
+        }
+        @keyframes heroCardFloatMobile {
+          to {
+            transform:translateY(-4px)
+          }
+        }
+        .service:hover,.person:hover,.review:hover {
+          transform:translateY(-5px)
+        }
+      }
+      @media(prefers-reduced-motion:reduce) {
+        *,*::before,*::after {
+          animation:none!important;
+          transition:none!important
+        }
+        .reveal,.service,.person,.review,.trust-item {
+          opacity:1!important;
+          transform:none!important;
+          filter:none!important
+        }
+      }
+      /* =========================================================
+   SECTION-BASED PREMIUM ANIMATION
+   Each page section enters with its own motion style.
+   No loader.
+   ========================================================= */ main {
+        overflow:clip
+      }
+      .section-motion {
+        opacity:0;
+        transform:translate3d(0,70px,0);
+        transition:     opacity 1s cubic-bezier(.16,1,.3,1),     transform 1s cubic-bezier(.16,1,.3,1);
+      }
+      .section-motion.in-view {
+        opacity:1;
+        transform:none
+      }
+      /* Hero: cinematic rise */ #home.section-motion {
+        transform:translate3d(0,35px,0) scale(.985)
+      }
+      #home.section-motion.in-view {
+        transform:none
+      }
+      /* Trust: slide upward */ #trust.section-motion {
+        transform:translate3d(0,55px,0)
+      }
+      #trust.section-motion.in-view {
+        transform:none
+      }
+      /* Gallery: zoom reveal */ #gallery.section-motion {
+        transform:translate3d(0,45px,0) scale(.965)
+      }
+      #gallery.section-motion.in-view {
+        transform:none
+      }
+      /* About: left-to-right */ #about.section-motion {
+        transform:translate3d(-65px,35px,0)
+      }
+      #about.section-motion.in-view {
+        transform:none
+      }
+      /* Treatments: scale + rise */ #treatments.section-motion {
+        transform:translate3d(0,65px,0) scale(.96)
+      }
+      #treatments.section-motion.in-view {
+        transform:none
+      }
+      /* Doctor: right-to-left */ #doctor.section-motion {
+        transform:translate3d(65px,35px,0)
+      }
+      #doctor.section-motion.in-view {
+        transform:none
+      }
+      /* Reviews: soft zoom */ #reviews.section-motion {
+        transform:translate3d(0,50px,0) scale(.975)
+      }
+      #reviews.section-motion.in-view {
+        transform:none
+      }
+      /* Contact: rise */ #contact.section-motion {
+        transform:translate3d(0,65px,0)
+      }
+      #contact.section-motion.in-view {
+        transform:none
+      }
+      /* Section heading animation after section arrives */ .section-motion.in-view .section-head .eyebrow {
+        animation:sectionEyebrow .7s both;
+      }
+      .section-motion.in-view .section-head h2 {
+        animation:sectionTitle .85s .08s both;
+      }
+      .section-motion.in-view .section-head p {
+        animation:sectionPara .75s .16s both;
+      }
+      @keyframes sectionEyebrow {
+        from {
+          opacity:0;
+          transform:translateY(14px);
+          letter-spacing:.22em
+        }
+        to {
+          opacity:1;
+          transform:none;
+          letter-spacing:.12em
+        }
+      }
+      @keyframes sectionTitle {
+        from {
+          opacity:0;
+          transform:translateY(22px)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      @keyframes sectionPara {
+        from {
+          opacity:0;
+          transform:translateY(14px)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      /* Cards enter only when their parent section becomes visible */ .section-motion.in-view .service, .section-motion.in-view .person, .section-motion.in-view .review, .section-motion.in-view .contact-card, .section-motion.in-view .map {
+        animation:cardSectionIn .75s cubic-bezier(.16,1,.3,1) both;
+      }
+      .section-motion.in-view .service:nth-child(1), .section-motion.in-view .person:nth-child(1), .section-motion.in-view .review:nth-child(1) {
+        animation-delay:.10s
+      }
+      .section-motion.in-view .service:nth-child(2), .section-motion.in-view .person:nth-child(2), .section-motion.in-view .review:nth-child(2) {
+        animation-delay:.17s
+      }
+      .section-motion.in-view .service:nth-child(3), .section-motion.in-view .person:nth-child(3), .section-motion.in-view .review:nth-child(3) {
+        animation-delay:.24s
+      }
+      .section-motion.in-view .service:nth-child(4), .section-motion.in-view .person:nth-child(4), .section-motion.in-view .review:nth-child(4) {
+        animation-delay:.31s
+      }
+      .section-motion.in-view .service:nth-child(5) {
+        animation-delay:.38s
+      }
+      .section-motion.in-view .service:nth-child(6) {
+        animation-delay:.45s
+      }
+      .section-motion.in-view .service:nth-child(7) {
+        animation-delay:.52s
+      }
+      .section-motion.in-view .service:nth-child(8) {
+        animation-delay:.59s
+      }
+      @keyframes cardSectionIn {
+        from {
+          opacity:0;
+          transform:translateY(30px) scale(.97)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      /* Images reveal after section */ .section-motion.in-view .photo img, .section-motion.in-view .doctor-img img {
+        animation:imageSectionIn 1s .12s both;
+      }
+      @keyframes imageSectionIn {
+        from {
+          opacity:0;
+          transform:scale(1.06)
+        }
+        to {
+          opacity:1;
+          transform:scale(1)
+        }
+      }
+      /* Marquee section gets a dedicated entrance */ .motion-marquee.section-motion {
+        opacity:0;
+        transform:translateY(25px);
+      }
+      .motion-marquee.section-motion.in-view {
+        opacity:1;
+        transform:none;
+      }
+      /* Footer section */ .footer.section-motion {
+        opacity:0;
+        transform:translateY(35px);
+      }
+      .footer.section-motion.in-view {
+        opacity:1;
+        transform:none;
+      }
+      /* Avoid conflict with generic reveal animations inside sections */ .section-motion .reveal:not(.show) {
+        opacity:0;
+      }
+      .section-motion.in-view .reveal.show {
+        animation:innerReveal .7s cubic-bezier(.16,1,.3,1) both;
+      }
+      @keyframes innerReveal {
+        from {
+          opacity:0;
+          transform:translateY(18px)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      @media(max-width:800px) {
+        #about.section-motion,#doctor.section-motion {
+          transform:translate3d(0,50px,0)
+        }
+        #about.section-motion.in-view,#doctor.section-motion.in-view {
+          transform:none
+        }
+      }
+      @media(prefers-reduced-motion:reduce) {
+        .section-motion,.section-motion.in-view,   #home.section-motion,#trust.section-motion,#gallery.section-motion,   #about.section-motion,#treatments.section-motion,#doctor.section-motion,   #reviews.section-motion,#contact.section-motion {
+          opacity:1!important;
+          transform:none!important;
+          transition:none!important;
+        }
+      }
+      /* ============================================================
+   FULL PAGE CINEMATIC SCROLL — SMOOTH MODE
+   Gentle scene-to-scene movement, no snapping, no blur/clip heavy work.
+   ============================================================ */ html {
+        scroll-behavior:smooth
+      }
+      body {
+        overflow-x:hidden
+      }
+      main > section, body > footer, .motion-marquee {
+        position:relative;
+        isolation:isolate;
+        opacity:.72;
+        transform:translate3d(0,42px,0) scale(.985);
+        transition:     opacity .72s cubic-bezier(.22,.61,.36,1),     transform .78s cubic-bezier(.22,.61,.36,1);
+      }
+      main > section.scene-active, body > footer.scene-active, .motion-marquee.scene-active {
+        opacity:1;
+        transform:translate3d(0,0,0) scale(1);
+        z-index:3;
+      }
+      main > section.scene-past, body > footer.scene-past, .motion-marquee.scene-past {
+        opacity:.96;
+        transform:translate3d(0,-12px,0) scale(.995);
+        z-index:1;
+      }
+      main > section::before, body > footer::before, .motion-marquee::before {
+        content:"";
+        position:absolute;
+        left:0;
+        right:0;
+        top:0;
+        height:1px;
+        pointer-events:none;
+        opacity:0;
+        background:linear-gradient(90deg,transparent,rgba(200,164,93,.45),transparent);
+        transform:scaleX(.2);
+        transition:transform .8s cubic-bezier(.22,.61,.36,1),opacity .5s ease;
+      }
+      main > section.scene-active::before, body > footer.scene-active::before, .motion-marquee.scene-active::before {
+        opacity:1;
+        transform:scaleX(1);
+      }
+      .scene-active > .container {
+        animation:smoothSceneContent .72s cubic-bezier(.22,.61,.36,1) both;
+      }
+      @keyframes smoothSceneContent {
+        from {
+          opacity:.45;
+          transform:translate3d(0,20px,0)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      .scene-active .section-head {
+        animation:smoothTitle .62s cubic-bezier(.22,.61,.36,1) both;
+      }
+      @keyframes smoothTitle {
+        from {
+          opacity:.5;
+          transform:translate3d(0,16px,0)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      /* Cards enter gently instead of jumping */ .scene-active .service, .scene-active .person, .scene-active .review, .scene-active .contact-card, .scene-active .map, .scene-active .trust-item, .scene-active .chip, .scene-active .check {
+        animation:smoothCard .58s cubic-bezier(.22,.61,.36,1) both;
+      }
+      .scene-active .service:nth-child(1), .scene-active .person:nth-child(1), .scene-active .review:nth-child(1), .scene-active .trust-item:nth-child(1) {
+        animation-delay:.04s
+      }
+      .scene-active .service:nth-child(2), .scene-active .person:nth-child(2), .scene-active .review:nth-child(2), .scene-active .trust-item:nth-child(2) {
+        animation-delay:.08s
+      }
+      .scene-active .service:nth-child(3), .scene-active .person:nth-child(3), .scene-active .review:nth-child(3), .scene-active .trust-item:nth-child(3) {
+        animation-delay:.12s
+      }
+      .scene-active .service:nth-child(4), .scene-active .person:nth-child(4), .scene-active .review:nth-child(4), .scene-active .trust-item:nth-child(4) {
+        animation-delay:.16s
+      }
+      .scene-active .service:nth-child(5) {
+        animation-delay:.20s
+      }
+      .scene-active .service:nth-child(6) {
+        animation-delay:.24s
+      }
+      .scene-active .service:nth-child(7) {
+        animation-delay:.28s
+      }
+      .scene-active .service:nth-child(8) {
+        animation-delay:.32s
+      }
+      @keyframes smoothCard {
+        from {
+          opacity:.55;
+          transform:translate3d(0,18px,0)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      /* Images: subtle scale, not a jump */ .scene-active img {
+        animation:smoothImage .8s cubic-bezier(.22,.61,.36,1) both;
+      }
+      @keyframes smoothImage {
+        from {
+          opacity:.8;
+          transform:scale(1.018)
+        }
+        to {
+          opacity:1;
+          transform:scale(1)
+        }
+      }
+      @media(max-width:800px) {
+        main > section,   body > footer,   .motion-marquee {
+          opacity:.8;
+          transform:translate3d(0,24px,0) scale(.99);
+          transition-duration:.62s;
+        }
+        main > section.scene-past,   body > footer.scene-past,   .motion-marquee.scene-past {
+          opacity:1;
+          transform:translate3d(0,-7px,0) scale(1);
+        }
+      }
+      @media(prefers-reduced-motion:reduce) {
+        html {
+          scroll-behavior:auto
+        }
+        main > section,   body > footer,   .motion-marquee,   main > section.scene-active,   body > footer.scene-active,   .motion-marquee.scene-active,   main > section.scene-past,   body > footer.scene-past,   .motion-marquee.scene-past {
+          opacity:1!important;
+          transform:none!important;
+          transition:none!important;
+        }
+      }
+      /* ============================================================
+   MOBILE ULTRA-SMOOTH MODE
+   Removes costly blur/filter/image entrance effects and
+   white image flashes on touch devices.
+   ============================================================ */ @media (max-width: 800px), (hover:none) and (pointer:coarse) {
+        html {
+          scroll-behavior:auto
+        }
+        body {
+          overflow-x:hidden
+        }
+        /* Sections: GPU-friendly translate/opacity only */   main > section,   body > footer,   .motion-marquee {
+          opacity:1;
+          transform:none;
+          filter:none !important;
+          clip-path:none !important;
+          transition:none !important;
+        }
+        main > section.scene-active,   body > footer.scene-active,   .motion-marquee.scene-active,   main > section.scene-past,   body > footer.scene-past,   .motion-marquee.scene-past {
+          opacity:1;
+          transform:none;
+          filter:none !important;
+        }
+        /* Disable section sweep that can look like a white flash */   main > section::before,   main > section::after,   body > footer::before,   body > footer::after,   .motion-marquee::before,   .motion-marquee::after {
+          display:none !important;
+          animation:none !important;
+        }
+        /* Disable expensive entrance image animation */   .scene-active img,   .photo img,   .doctor-img img,   .hero-img img {
+          animation:none !important;
+          transition:none !important;
+          transform:none !important;
+          filter:none !important;
+          opacity:1 !important;
+        }
+        /* No image pseudo-element sweep */   .photo::before,.photo::after,   .doctor-img::before,.doctor-img::after,   .hero-img::before,.hero-img::after,   .map::before,.map::after {
+          display:none !important;
+          animation:none !important;
+          transition:none !important;
+        }
+        /* Keep useful lightweight hover/tap feedback */   .btn {
+          transition:transform .18s ease,opacity .18s ease !important;
+          will-change:auto !important;
+        }
+        .btn:hover {
+          transform:none
+        }
+        .btn:active {
+          transform:scale(.98)
+        }
+        /* Cards: no perpetual animation or GPU-heavy effects */   .service,.person,.review,.contact-card,.map,.trust-item,.chip,.check {
+          animation:none !important;
+          transition:transform .2s ease,box-shadow .2s ease !important;
+          will-change:auto !important;
+        }
+        /* Stop floating effects on mobile */   .hero-card,   .float-card,   .floating-wa,   .carousel-caption {
+          animation:none !important;
+        }
+        /* Reduce costly backdrop/filter effects */   .nav {
+          backdrop-filter:none !important;
+          -webkit-backdrop-filter:none !important;
+        }
+        /* Scroll reveal is immediate on mobile */   .reveal,   .reveal:not(.show),   .section-motion .reveal:not(.show),   .section-motion.in-view .reveal.show {
+          opacity:1 !important;
+          transform:none !important;
+          filter:none !important;
+          transition:none !important;
+          animation:none !important;
+        }
+        /* Prevent browser image repaint flicker */   img {
+          backface-visibility:hidden;
+          -webkit-backface-visibility:hidden;
+          transform:translateZ(0);
+        }
+      }
+      /* Desktop keeps cinematic animation; touch devices prioritize smoothness. */ @media (min-width:801px) and (hover:hover) {
+        main > section,   body > footer,   .motion-marquee {
+          will-change:transform,opacity;
+        }
+      }
+      /* ============================================================
+   SCROLL-DOWN ONLY SECTION ANIMATION
+   Down: next section rises smoothly.
+   Up: NO entrance animation / no reverse animation.
+   ============================================================ */ @media (min-width:801px) {
+        main > section,   body > footer,   .motion-marquee {
+          opacity:1;
+          transform:none;
+          filter:none;
+          clip-path:none;
+        }
+        /* Only the upcoming section gets the entrance state while scrolling down. */   main > section.scene-down-enter,   body > footer.scene-down-enter,   .motion-marquee.scene-down-enter {
+          animation:sectionRiseOnlyDown .72s cubic-bezier(.22,.61,.36,1) both;
+        }
+        @keyframes sectionRiseOnlyDown {
+          from {
+            opacity:.55;
+            transform:translate3d(0,55px,0) scale(.985)
+          }
+          to {
+            opacity:1;
+            transform:none
+          }
+        }
+        /* Never animate a section when user scrolls upward. */   main > section.scene-up-static,   body > footer.scene-up-static,   .motion-marquee.scene-up-static {
+          animation:none!important;
+          opacity:1!important;
+          transform:none!important;
+          filter:none!important;
+          clip-path:none!important;
+        }
+        .scene-down-enter > .container {
+          animation:downContent .65s .04s cubic-bezier(.22,.61,.36,1) both;
+        }
+        @keyframes downContent {
+          from {
+            opacity:.65;
+            transform:translateY(18px)
+          }
+          to {
+            opacity:1;
+            transform:none
+          }
+        }
+        /* Disable old scene animations in desktop one-direction mode */   main > section.scene-active .service,   main > section.scene-active .person,   main > section.scene-active .review,   main > section.scene-active .contact-card,   main > section.scene-active .map,   main > section.scene-active .trust-item,   body > footer.scene-active *,   .motion-marquee.scene-active * {
+          animation:none;
+        }
+      }
+      /* Mobile: keep the previously optimized no-flash/no-jank mode. */ @media (max-width:800px), (hover:none) and (pointer:coarse) {
+        main > section,   body > footer,   .motion-marquee {
+          opacity:1!important;
+          transform:none!important;
+          filter:none!important;
+          clip-path:none!important;
+          animation:none!important;
+          transition:none!important;
+        }
+      }
+      /* FINAL: SINGLE, SMOOTH, NON-BLINK SCROLL ANIMATION */ html {
+        scroll-behavior:smooth!important
+      }
+      main>section,body>footer,.motion-marquee {
+        opacity:1!important;
+        transform:none!important;
+        filter:none!important;
+        clip-path:none!important;
+        animation:none!important;
+        transition:none!important;
+        will-change:auto!important;
+      }
+      main>section::before,main>section::after, body>footer::before,body>footer::after, .motion-marquee::before,.motion-marquee::after {
+        display:none!important;
+        animation:none!important;
+        transition:none!important;
+      }
+      /* One and only one scene animation, downward scroll only */ @media (min-width:801px) and (hover:hover) {
+        .single-scroll-enter {
+          animation:singleSmoothEnter .78s cubic-bezier(.22,.61,.36,1) both!important;
+          will-change:opacity,transform!important;
+        }
+        @keyframes singleSmoothEnter {
+          0% {
+            opacity:.72;
+            transform:translate3d(0,34px,0)
+          }
+          100% {
+            opacity:1;
+            transform:translate3d(0,0,0)
+          }
+        }
+      }
+      @media (max-width:800px),(hover:none) and (pointer:coarse) {
+        html {
+          scroll-behavior:auto!important
+        }
+        .single-scroll-enter {
+          animation:none!important;
+          opacity:1!important;
+          transform:none!important;
+        }
+        img {
+          opacity:1!important;
+          transform:none!important;
+          filter:none!important;
+          animation:none!important;
+          transition:none!important;
+          backface-visibility:hidden;
+          -webkit-backface-visibility:hidden;
+        }
+      }
+      /* ============================================================
+   SINGLE SMOOTH SECTION ANIMATION — DESKTOP / TABLET / MOBILE
+   One animation only. Down-scroll entrance. No reverse animation.
+   ============================================================ */ html {
+        scroll-behavior:smooth
+      }
+      body {
+        overflow-x:hidden
+      }
+      main > section, body > footer, .motion-marquee {
+        opacity:1!important;
+        transform:none!important;
+        filter:none!important;
+        clip-path:none!important;
+        transition:none!important;
+        animation:none!important;
+        will-change:auto;
+      }
+      /* The ONLY section entrance animation */ main > section.single-section-enter, body > footer.single-section-enter, .motion-marquee.single-section-enter {
+        animation:singleSectionRise .68s cubic-bezier(.22,.61,.36,1) both!important;
+        will-change:transform,opacity;
+      }
+      @keyframes singleSectionRise {
+        0% {
+          opacity:.72;
+          transform:translate3d(0,34px,0);
+        }
+        100% {
+          opacity:1;
+          transform:translate3d(0,0,0);
+        }
+      }
+      /* Keep all children static so there is NEVER a second animation */ .single-section-enter > *, .single-section-enter .container, .single-section-enter img, .single-section-enter .service, .single-section-enter .person, .single-section-enter .review, .single-section-enter .trust-item, .single-section-enter .contact-card, .single-section-enter .map, .single-section-enter .section-head {
+        animation:none!important;
+        filter:none!important;
+        opacity:1;
+      }
+      /* Touch devices use exactly the same single animation */ @media (max-width:1024px), (hover:none) and (pointer:coarse) {
+        html {
+          scroll-behavior:smooth
+        }
+        main > section.single-section-enter,   body > footer.single-section-enter,   .motion-marquee.single-section-enter {
+          animation:singleSectionRiseMobile .62s cubic-bezier(.22,.61,.36,1) both!important;
+        }
+        @keyframes singleSectionRiseMobile {
+          from {
+            opacity:.8;
+            transform:translate3d(0,24px,0);
+          }
+          to {
+            opacity:1;
+            transform:translate3d(0,0,0);
+          }
+        }
+        /* Absolutely no image flash */   img {
+          animation:none!important;
+          filter:none!important;
+          transition:none!important;
+          transform:none!important;
+          backface-visibility:hidden;
+          -webkit-backface-visibility:hidden;
+        }
+        /* Remove old decorative sweeps that can flash on mobile */   main > section::before,   main > section::after,   body > footer::before,   body > footer::after,   .motion-marquee::before,   .motion-marquee::after,   .photo::before,.photo::after,   .doctor-img::before,.doctor-img::after,   .hero-img::before,.hero-img::after,   .map::before,.map::after {
+          animation:none!important;
+        }
+      }
+      /* ============================================================
+   FINAL FIX — SAME SINGLE SECTION MOTION ON MOBILE + TABLET
+   ============================================================ */  /* Remove mobile "static only" override from earlier versions */ @media (max-width:1024px), (hover:none) and (pointer:coarse) {
+        main > section,   body > footer,   .motion-marquee {
+          opacity:1!important;
+          transform:none!important;
+          filter:none!important;
+          clip-path:none!important;
+          transition:none!important;
+          animation:none!important;
+        }
+        /* Re-enable ONLY the single section animation */   main > section.single-section-enter,   body > footer.single-section-enter,   .motion-marquee.single-section-enter {
+          opacity:1!important;
+          transform:translate3d(0,0,0)!important;
+          animation:singleSectionRiseMobileFinal .64s cubic-bezier(.22,.61,.36,1) both!important;
+          will-change:transform,opacity;
+        }
+        @keyframes singleSectionRiseMobileFinal {
+          from {
+            opacity:.72;
+            transform:translate3d(0,26px,0)!important
+          }
+          to {
+            opacity:1;
+            transform:translate3d(0,0,0)!important
+          }
+        }
+        /* Children stay static = no double animation */   main > section.single-section-enter > *,   body > footer.single-section-enter > *,   .motion-marquee.single-section-enter > *,   .single-section-enter img,   .single-section-enter .service,   .single-section-enter .person,   .single-section-enter .review,   .single-section-enter .section-head {
+          animation:none!important;
+          filter:none!important;
+        }
+        /* Keep images completely stable: no white blink */   .single-section-enter img,   img {
+          opacity:1!important;
+          transform:none!important;
+          filter:none!important;
+          transition:none!important;
+          backface-visibility:hidden;
+          -webkit-backface-visibility:hidden;
+        }
+        /* Keep the marquee itself moving on touch devices */   .motion-track {
+          animation:marquee 24s linear infinite!important;
+          will-change:transform;
+        }
+      }
+      /* ============================================================
+   Disable old reveal systems only for elements that could
+   conflict with the single section entrance.
+   ============================================================ */ .single-section-enter .reveal, .single-section-enter .reveal.show {
+        animation:none!important;
+        opacity:1!important;
+        transform:none!important;
+        filter:none!important;
+        transition:none!important;
+      }
+      @media (max-width:1024px), (hover:none) and (pointer:coarse) {
+        main > section,   body > footer,   .motion-marquee {
+          content-visibility:visible!important;
+          contain-intrinsic-size:auto!important;
+        }
+      }
+      /* ============================================================
+   REAL MAHAKAL CHIRO CARE HOSPITAL — FULL HERO BACKGROUND
+   ============================================================ */ .hero-real-hospital {
+        position:relative;
+        min-height:clamp(650px,82vh,820px);
+        overflow:hidden;
+        isolation:isolate;
+        background:#17312b;
+      }
+      .hero-real-hospital .hero-grid {
+        position:relative;
+        z-index:3;
+        min-height:clamp(650px,82vh,820px);
+        display:flex;
+        align-items:center;
+        padding:70px 0;
+      }
+      .hero-hospital-bg {
+        position:absolute;
+        inset:0;
+        z-index:0;
+        overflow:hidden;
+      }
+      .hero-hospital-bg img {
+        width:100%;
+        height:100%;
+        display:block;
+        object-fit:cover;
+        object-position:center 48%;
+        opacity:1;
+        transform:none!important;
+        animation:none!important;
+        filter:none!important;
+      }
+      .hero-hospital-overlay {
+        position:absolute;
+        inset:0;
+        z-index:1;
+        background:     linear-gradient(90deg,rgba(10,30,25,.86) 0%,rgba(10,30,25,.70) 32%,rgba(10,30,25,.30) 67%,rgba(10,30,25,.16) 100%),     linear-gradient(0deg,rgba(8,25,21,.38),rgba(8,25,21,.08));
+        pointer-events:none;
+      }
+      .hero-real-hospital .hero-copy {
+        max-width:720px;
+        color:#fff;
+        position:relative;
+        z-index:4;
+      }
+      .hero-real-hospital .hero-copy p {
+        color:rgba(255,255,255,.88);
+      }
+      .hero-real-hospital .hero-copy .hero-note {
+        color:#fff;
+      }
+      .hero-real-hospital .hero-copy .hero-note span {
+        color:rgba(255,255,255,.86)!important;
+      }
+      .hero-real-hospital .hero-copy h1 em {
+        color:#d8c18d;
+      }
+      .hero-real-hospital .hero-copy .eyebrow {
+        color:#e4d09e;
+      }
+      .hero-real-hospital .hero-copy .actions {
+        position:relative;
+        z-index:5;
+      }
+      .hero-real-hospital .hero-card {
+        display:none!important;
+      }
+      /* Keep hero copy animations, but never animate the background image */ .hero-real-hospital .hero-hospital-bg, .hero-real-hospital .hero-hospital-bg img, .hero-real-hospital .hero-hospital-overlay {
+        animation:none!important;
+        transition:none!important;
+        filter:none!important;
+      }
+      @media(max-width:980px) {
+        .hero-real-hospital .hero-grid {
+          min-height:680px;
+          padding:55px 0;
+        }
+        .hero-hospital-overlay {
+          background:       linear-gradient(90deg,rgba(10,30,25,.82),rgba(10,30,25,.42)),       linear-gradient(0deg,rgba(8,25,21,.42),rgba(8,25,21,.10));
+        }
+      }
+      @media(max-width:620px) {
+        .hero-real-hospital,   .hero-real-hospital .hero-grid {
+          min-height:700px;
+        }
+        .hero-real-hospital .hero-grid {
+          padding:42px 0;
+          align-items:flex-end;
+        }
+        .hero-hospital-bg img {
+          object-position:56% center;
+        }
+        .hero-hospital-overlay {
+          background:       linear-gradient(180deg,rgba(10,30,25,.18) 0%,rgba(10,30,25,.46) 38%,rgba(10,30,25,.88) 100%);
+        }
+      }
+      /* Reliable header/footer anchor navigation */ html {
+        scroll-behavior:smooth;
+        scroll-padding-top:96px
+      }
+      [id] {
+        scroll-margin-top:96px
+      }
+      @media(max-width:800px) {
+        html {
+          scroll-behavior:smooth;
+          scroll-padding-top:78px
+        }
+        [id] {
+          scroll-margin-top:78px
+        }
+      }
+      /* ===== HOME-FIRST NAVIGATION + BUTTON ALIGNMENT ===== */ html {
+        scroll-padding-top: 92px;
+      }
+      .navin {
+        align-items:center;
+      }
+      .nav .menu {
+        align-items:center;
+        justify-content:flex-end;
+      }
+      .nav-appointment {
+        min-width:154px;
+        white-space:nowrap;
+      }
+      .actions {
+        align-items:center;
+      }
+      .actions .btn {
+        min-height:48px;
+        min-width:160px;
+      }
+      .section-more {
+        display:flex;
+        justify-content:center;
+        margin-top:28px;
+      }
+      .section-more .btn {
+        min-width:190px;
+      }
+      /* Keep content visible even when animation scripts are blocked by local-file/browser restrictions. */ .reveal {
+        opacity:1;
+        transform:none;
+        filter:none;
+      }
+      .js-reveal-enabled .reveal {
+        opacity:1 !important;
+        transform:none !important;
+        filter:none !important;
+      }
+      .js-reveal-enabled .reveal.show {
+        opacity:1 !important;
+        transform:none !important;
+        filter:none !important;
+      }
+      @media (max-width:980px) {
+        .nav-appointment {
+          width:100%;
+        }
+        .menu.mobile-open .nav-appointment {
+          display:flex;
+        }
+        .nav .menu.mobile-open {
+          max-height:calc(100vh - 90px);
+          overflow:auto;
+        }
+      }
+      @media (max-width:620px) {
+        .actions {
+          width:100%;
+        }
+        .actions .btn {
+          width:100%;
+          min-width:0;
+        }
+        .section-more .btn {
+          width:100%;
+          min-width:0;
+        }
+        .section-more {
+          width:100%;
+        }
+      }
+      /* ===== PREMIUM TYPOGRAPHY + HEADER/FOOTER SOCIAL ICONS ===== */       @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+      body, body * {
+        font-family:'DM Sans',Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      }
+      h1,h2,h3,h4,h5,h6,.foot-brand,.menu,.btn,.eyebrow,.chip,.badge,strong {
+        font-family:'Manrope','DM Sans',Inter,ui-sans-serif,system-ui,sans-serif;
+      }
+      .social-links {
+        display:flex;
+        align-items:center;
+        gap:9px;
+        flex-shrink:0;
+      }
+      .social-links a {
+        width:38px;
+        height:38px;
+        border:1px solid rgba(255,255,255,.28);
+        border-radius:50%;
+        display:inline-flex;
+        align-items:center;
+        justify-content:center;
+        color:#fff;
+        background:rgba(255,255,255,.08);
+        backdrop-filter:blur(8px);
+        -webkit-backdrop-filter:blur(8px);
+        box-shadow:0 8px 22px rgba(0,0,0,.10);
+        transition:transform .4s var(--ease),box-shadow .4s var(--ease),background .4s ease,border-color .4s ease;
+        animation:socialFloat 4s ease-in-out infinite;
+      }
+      .social-links a:nth-child(2) {
+        animation-delay:.12s
+      }
+      .social-links a:nth-child(3) {
+        animation-delay:.24s
+      }
+      .social-links a:nth-child(4) {
+        animation-delay:.36s
+      }
+      .social-links a:nth-child(5) {
+        animation-delay:.48s
+      }
+      .social-links a:hover {
+        transform:translateY(-5px) scale(1.1) rotate(-3deg);
+        background:rgba(255,255,255,.18);
+        border-color:rgba(255,255,255,.65);
+        box-shadow:0 14px 30px rgba(0,0,0,.20),0 0 20px rgba(200,164,93,.18);
+        animation-play-state:paused;
+      }
+      .social-links svg {
+        width:18px;
+        height:18px;
+        fill:currentColor;
+        stroke:currentColor;
+        stroke-width:0;
+      }
+      .social-links .wa svg {
+        width:19px;
+        height:19px
+      }
+      .social-links .channel svg {
+        width:19px;
+        height:19px
+      }
+      .social-links .wa {
+        color:#fff
+      }
+      .social-links .channel {
+        color:#fff
+      }
+      @keyframes socialFloat {
+        0%,100% {
+          transform:translateY(0)
+        }
+        50% {
+          transform:translateY(-3px)
+        }
+      }
+      .footer-social {
+        margin-top:24px;
+        padding-top:20px;
+        border-top:1px solid rgba(255,255,255,.10);
+      }
+      .footer-social-label {
+        display:block;
+        color:#fff;
+        font-family:'Manrope',sans-serif;
+        font-size:11px;
+        font-weight:800;
+        letter-spacing:.12em;
+        text-transform:uppercase;
+        margin-bottom:12px;
+      }
+      .footer-social .social-links a {
+        width:40px;
+        height:40px;
+        background:rgba(255,255,255,.06);
+        border-color:rgba(255,255,255,.14);
+      }
+      .footer-social .social-links a:hover {
+        background:rgba(200,164,93,.18);
+        border-color:rgba(200,164,93,.55);
+      }
+      @media(max-width:1100px) {
+        .navin {
+          gap:14px
+        }
+        .menu {
+          gap:16px
+        }
+        .header-social .social-links {
+          gap:6px
+        }
+        .header-social .social-links a {
+          width:34px;
+          height:34px
+        }
+        .header-social .social-links svg {
+          width:16px;
+          height:16px
+        }
+      }
+      @media(max-width:980px) {
+        .header-social {
+          display:none
+        }
+      }
+      @media(max-width:620px) {
+        .footer-social .social-links {
+          gap:8px
+        }
+      }
+      /* ===== MULTI-PAGE LUXURY SYSTEM ===== */ :root {
+        --page-safe:20px
+      }
+      body {
+        overflow-x:hidden
+      }
+      .container {
+        width:min(var(--max),calc(100% - 40px));
+        margin-left:auto;
+        margin-right:auto
+      }
+      .nav .container,.topbar .container,.copyright {
+        padding-left:0;
+        padding-right:0
+      }
+      .page-hero {
+        padding:clamp(96px,12vw,150px) 0 72px;
+        background:linear-gradient(135deg,var(--dark),var(--brand));
+        color:#fff;
+        position:relative;
+        overflow:hidden
+      }
+      .page-hero:after {
+        content:"";
+        position:absolute;
+        width:420px;
+        height:420px;
+        border-radius:50%;
+        right:-160px;
+        top:-170px;
+        background:rgba(200,164,93,.16);
+        filter:blur(8px)
+      }
+      .page-hero .container {
+        position:relative;
+        z-index:1
+      }
+      .page-hero h1 {
+        font-family:Manrope,'DM Sans',sans-serif;
+        font-size:clamp(42px,6vw,76px);
+        letter-spacing:-.045em;
+        max-width:900px
+      }
+      .page-hero h1 em {
+        font-family:Georgia,'Times New Roman',serif;
+        font-weight:400;
+        color:#f3e6c8
+      }
+      .page-hero p {
+        max-width:720px;
+        color:rgba(255,255,255,.78);
+        font-size:18px;
+        margin:22px 0 0
+      }
+      .page-content {
+        padding:78px 0
+      }
+      .page-content .section {
+        padding-top:0;
+        padding-bottom:0
+      }
+      .more-wrap {
+        display:flex;
+        justify-content:flex-start;
+        margin-top:28px
+      }
+      .click-more {
+        display:inline-flex;
+        align-items:center;
+        gap:10px;
+        padding:12px 18px;
+        border:1px solid rgba(44,74,66,.18);
+        border-radius:999px;
+        background:#fff;
+        color:var(--brand);
+        font-weight:700;
+        box-shadow:0 10px 28px rgba(23,49,43,.08);
+        transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s ease,background .35s ease,color .35s ease
+      }
+      .click-more:hover {
+        transform:translateY(-3px);
+        background:var(--brand);
+        color:#fff;
+        box-shadow:0 15px 34px rgba(23,49,43,.15)
+      }
+      .service-grid .service {
+        position:relative
+      }
+      .service .click-more {
+        margin-top:16px;
+        padding:9px 13px;
+        font-size:13px
+      }
+      .detail-grid {
+        display:grid;
+        grid-template-columns:minmax(0,1.35fr) minmax(280px,.65fr);
+        gap:34px;
+        align-items:start
+      }
+      .detail-card {
+        background:#fff;
+        border:1px solid var(--line);
+        border-radius:24px;
+        padding:34px;
+        box-shadow:var(--shadow)
+      }
+      .detail-card h2,.detail-card h3 {
+        font-family:Manrope,'DM Sans',sans-serif;
+        letter-spacing:-.025em
+      }
+      .detail-card h2 {
+        font-size:clamp(30px,4vw,46px);
+        color:var(--dark)
+      }
+      .detail-card h3 {
+        font-size:20px;
+        margin:26px 0 10px
+      }
+      .detail-card p,.detail-card li {
+        color:var(--muted)
+      }
+      .detail-card ul {
+        padding-left:20px
+      }
+      .detail-aside {
+        background:linear-gradient(145deg,var(--mint),#fff);
+        border:1px solid var(--line);
+        border-radius:24px;
+        padding:28px;
+        position:sticky;
+        top:100px
+      }
+      .detail-aside .btn {
+        width:100%;
+        justify-content:center;
+        margin-top:12px
+      }
+      .breadcrumb {
+        font-size:13px;
+        color:rgba(255,255,255,.68);
+        margin-bottom:16px
+      }
+      .breadcrumb a {
+        text-decoration:underline;
+        text-underline-offset:3px
+      }
+      @media(max-width:800px) {
+        .detail-grid {
+          grid-template-columns:1fr
+        }
+        .detail-aside {
+          position:static
+        }
+        .page-content {
+          padding:58px 0
+        }
+        .page-hero {
+          padding-top:110px
+        }
+        .service .click-more {
+          margin-bottom:4px
+        }
+      }
+      @media(max-width:560px) {
+        .container {
+          width:calc(100% - 40px)
+        }
+        .detail-card {
+          padding:24px
+        }
+        .page-hero h1 {
+          font-size:42px
+        }
+      }
+      /* Navbar background — non-home pages only */ .nav {
+        background: #1E3530 !important;
+      }
+      @media (max-width:980px) {
+        .nav {
+          background: #1E3530 !important;
+        }
+        .nav .menu {
+          background: #1E3530 !important;
+        }
+      }
+    </style>
+    <!-- ===== HOMEPAGE TYPOGRAPHY MATCH — SAME FONT SYSTEM AS index.html ===== -->
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+      body, body * {
+        font-family:'DM Sans',Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      }
+      h1,h2,h3,h4,h5,h6,.foot-brand,.menu,.btn,.eyebrow,.chip,.badge,strong {
+        font-family:'Manrope','DM Sans',Inter,ui-sans-serif,system-ui,sans-serif;
+      }
+      .page-hero h1 {
+        font-family:'Manrope','DM Sans',Inter,ui-sans-serif,system-ui,sans-serif;
+      }
+      .page-hero h1 em {
+        font-family:Georgia,'Times New Roman',serif;
+      }
+    </style>
+    <style id="mahakal-seo-layout">
+      /* Mahakal Chiro Care: shared page safety + conversion layer */ .container {
+        width:calc(100% - 60px)!important;
+        max-width:1180px;
+        margin-left:auto!important;
+        margin-right:auto!important;
+        box-sizing:border-box
+      }
+      main,.page-content {
+        box-sizing:border-box
+      }
+      .seo-faq-section {
+        padding:72px 0 30px
+      }
+      .seo-faq-wrap {
+        width:calc(100% - 60px);
+        max-width:980px;
+        margin:0 auto
+      }
+      .seo-faq-eyebrow {
+        font-size:.78rem;
+        letter-spacing:.16em;
+        text-transform:uppercase;
+        color:#41665C;
+        font-weight:700;
+        margin-bottom:10px
+      }
+      .seo-faq-title {
+        font-family:Manrope,system-ui,sans-serif;
+        font-size:clamp(28px,4vw,44px);
+        line-height:1.08;
+        color:#17312B;
+        margin:0 0 12px
+      }
+      .seo-faq-intro {
+        font-family:'DM Sans',system-ui,sans-serif;
+        color:#687873;
+        max-width:760px;
+        line-height:1.7;
+        margin:0 0 26px
+      }
+      .seo-faq-grid {
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:12px
+      }
+      .seo-faq-item {
+        background:#fff;
+        border:1px solid #DDE8E4;
+        border-radius:16px;
+        padding:0 18px;
+        box-shadow:0 10px 30px rgba(23,49,43,.05)
+      }
+      .seo-faq-item summary {
+        cursor:pointer;
+        list-style:none;
+        padding:18px 28px 18px 0;
+        position:relative;
+        font-family:Manrope,system-ui,sans-serif;
+        font-weight:700;
+        color:#18302B;
+        line-height:1.45
+      }
+      .seo-faq-item summary::-webkit-details-marker {
+        display:none
+      }
+      .seo-faq-item summary:after {
+        content:'+';
+        position:absolute;
+        right:0;
+        top:16px;
+        font-size:22px;
+        font-weight:400;
+        color:#C8A45D
+      }
+      .seo-faq-item[open] summary:after {
+        content:'–'
+      }
+      .seo-faq-answer {
+        font-family:'DM Sans',system-ui,sans-serif;
+        color:#687873;
+        line-height:1.7;
+        padding:0 0 18px
+      }
+      .seo-cta {
+        margin-top:30px;
+        padding:22px;
+        border-radius:18px;
+        background:#EEF4F2;
+        border:1px solid #DDE8E4;
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        gap:20px
+      }
+      .seo-cta strong {
+        font-family:Manrope,system-ui,sans-serif;
+        color:#17312B;
+        font-size:18px
+      }
+      .seo-cta span {
+        display:block;
+        font-family:'DM Sans',system-ui,sans-serif;
+        color:#687873;
+        margin-top:5px
+      }
+      .seo-cta a {
+        display:inline-flex;
+        align-items:center;
+        justify-content:center;
+        text-decoration:none;
+        white-space:nowrap
+      }
+      @media(max-width:760px) {
+        .container {
+          width:calc(100% - 60px)!important
+        }
+        .seo-faq-wrap {
+          width:calc(100% - 60px)
+        }
+        .seo-faq-grid {
+          grid-template-columns:1fr
+        }
+        .seo-faq-section {
+          padding:52px 0 24px
+        }
+        .seo-cta {
+          align-items:flex-start;
+          flex-direction:column
+        }
+        .seo-cta a {
+          width:100%
+        }
+      }
+    </style>
+    <script data-mahakal-breadcrumb="1" type="application/ld+json">
+            {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mahakalchirocare.in/"}, {"@type": "ListItem", "position": 2, "name": "Knee Pain & Arthritis Treatment in Ujjain", "item": "https://mahakalchirocare.in/treatment-knee-arthritis"}]}
+          
+    </script>
+    <style id="mahakal-global-header-font-fix">
+      /* Mahakal Chiro Care — shared homepage header + typography on every page */ @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+      html, body {
+        font-family: 'DM Sans', Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+      }
+      body, body * {
+        font-family: 'DM Sans', Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+      h1, h2, h3, h4, h5, h6, .foot-brand, .menu, .btn, .eyebrow, .chip, .badge, strong {
+        font-family: 'Manrope', 'DM Sans', Inter, ui-sans-serif, system-ui, sans-serif !important;
+      }
+      .nav {
+        position: sticky !important;
+        top: 0 !important;
+        z-index: 9999 !important;
+        width: 100% !important;
+      }
+      .nav .navin {
+        position: static !important;
+        height: 78px !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+      }
+      .nav .menu {
+        align-items: center !important;
+      }
+      .nav .menu a {
+        font-family: 'Manrope', 'DM Sans', Inter, ui-sans-serif, system-ui, sans-serif !important;
+      }
+      @media (max-width: 900px) {
+        .nav .navin {
+          height: 70px !important;
+        }
+      }
+    </style>
+    <style id="mahakal-navbar-weboo-editable-v2">
+      /* MAHAKAL CHIRO CARE — NAVBAR / WEBoo EDITABLE CONTROLS */ :root {
+        --mc-nav-desktop-bg: #1E3530;
+        --mc-nav-mobile-bg: #1E3530;
+        --mc-nav-mobile-menu-bg: #1E3530;
+        --mc-nav-text: #ffffff;
+        --mc-nav-hover: #c9a45c;
+        --mc-nav-border: rgba(201,164,93,.28);
+        --mc-nav-height-desktop: 78px;
+        --mc-nav-height-mobile: 68px;
+        --mc-nav-logo-width-desktop: 205px;
+        --mc-nav-logo-width-mobile: 175px;
+        --mc-nav-gap-desktop: 18px;
+        --mc-nav-font-size: 14px;
+      }
+      /* Keep these properties ordinary (not !important) so Weboo inline edits win. */ .nav {
+        background-color: var(--mc-nav-desktop-bg);
+        background-image: none;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        border-bottom: 1px solid var(--mc-nav-border);
+      }
+      .nav .navin {
+        min-height:var(--mc-nav-height-desktop);
+        height:var(--mc-nav-height-desktop);
+        gap:16px;
+      }
+      .nav .official-logo {
+        width:var(--mc-nav-logo-width-desktop);
+        max-width:var(--mc-nav-logo-width-desktop);
+      }
+      .nav .menu {
+        display:flex;
+        flex:1 1 auto;
+        align-items:center;
+        justify-content:flex-end;
+        gap:var(--mc-nav-gap-desktop);
+      }
+      .nav .menu a {
+        color:var(--mc-nav-text);
+        font-size:var(--mc-nav-font-size);
+      }
+      .nav .menu a:hover {
+        color:var(--mc-nav-hover);
+      }
+      .nav .mobile {
+        display:none;
+        color:var(--mc-nav-text);
+      }
+      @media (max-width:980px) {
+        .nav {
+          background-color:var(--mc-nav-mobile-bg);
+        }
+        .nav .navin {
+          min-height:var(--mc-nav-height-mobile);
+          height:var(--mc-nav-height-mobile);
+        }
+        .nav .official-logo {
+          width:var(--mc-nav-logo-width-mobile);
+          max-width:58vw;
+        }
+        .nav .mobile {
+          display:flex;
+        }
+        .nav .menu {
+          display:none;
+          position:absolute;
+          left:12px;
+          right:12px;
+          top:var(--mc-nav-height-mobile);
+          width:auto;
+          max-width:none;
+          max-height:calc(100vh - 84px);
+          flex-direction:column;
+          align-items:stretch;
+          justify-content:flex-start;
+          gap:2px;
+          padding:12px;
+          margin:0;
+          box-sizing:border-box;
+          background-color:var(--mc-nav-mobile-menu-bg);
+          border:1px solid rgba(255,255,255,.12);
+          border-radius:16px;
+          box-shadow:0 18px 40px rgba(0,0,0,.22);
+          overflow-y:auto;
+          z-index:10001;
+        }
+        .nav .menu.mobile-open {
+          display:flex;
+        }
+        .nav .menu a {
+          display:flex;
+          width:100%;
+          box-sizing:border-box;
+          align-items:center;
+          padding:12px 13px;
+          white-space:normal;
+        }
+        .nav .menu .nav-appointment {
+          width:100%;
+          min-width:0;
+          margin-top:7px;
+        }
+      }
+      @media (max-width:420px) {
+        .nav .navin {
+          width:calc(100% - 16px);
+        }
+        .nav .official-logo {
+          width:min(165px,58vw);
+          max-width:58vw;
+        }
+      }
+    </style>
+    <style id="desktop-mode-mobile-fix">
+      /* Mobile: render the same 1280px desktop canvas, scaled by the browser. */ html, body {
+        min-width: 1280px !important;
+        width: 1280px !important;
+      }
+      body {
+        overflow-x: hidden !important;
+      }
+    </style>
+    <style id="weboo-desktop-mode-fix">
+      /* WeBoo-safe desktop canvas: mobile renders the exact desktop layout, scaled to fit. */ @media (max-width: 1279px) {
+        html {
+          width:1280px !important;
+          min-width:1280px !important;
+          overflow-x:hidden !important;
+        }
+        body {
+          width:1280px !important;
+          min-width:1280px !important;
+          max-width:1280px !important;
+          overflow-x:hidden !important;
+        }
+      }
+    </style>
+    <script id="weboo-desktop-mode-scale">
+            (function(){
+              function fitDesktopCanvas(){
+                var w = window.innerWidth || document.documentElement.clientWidth || 1280;
+                var scale = w < 1280 ? Math.max(0.25, w / 1280) : 1;
+                if (document.body) document.body.style.zoom = String(scale);
+              }
+              if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', fitDesktopCanvas, {once:true});
+              } else { fitDesktopCanvas(); }
+              window.addEventListener('resize', fitDesktopCanvas, {passive:true});
+            })();
+          
+    </script>
+    <style id="mahakal-premium-motion-v3">
+      /* ===== Mahakal Chiro Care: refined motion system ===== */ :root {
+        --mcc-ease:cubic-bezier(.22,1,.36,1)
+      }
+      .mcc-motion-ready .mcc-reveal {
+        opacity:0;
+        transform:translateY(28px);
+        filter:blur(6px);
+        transition:opacity .85s var(--mcc-ease),transform .85s var(--mcc-ease),filter .85s var(--mcc-ease)
+      }
+      .mcc-motion-ready .mcc-reveal.mcc-in {
+        opacity:1;
+        transform:none;
+        filter:none
+      }
+      .mcc-mask {
+        clip-path:inset(0 100% 0 0);
+        transition:clip-path 1s var(--mcc-ease)
+      }
+      .mcc-mask.mcc-in {
+        clip-path:inset(0 0 0 0)
+      }
+      .mcc-gradient-text {
+        background:linear-gradient(90deg,#fff,#e8d39d,#fff);
+        background-size:220% auto;
+        -webkit-background-clip:text;
+        background-clip:text;
+        color:transparent;
+        animation:mccGradientShift 6s linear infinite
+      }
+      @keyframes mccGradientShift {
+        to {
+          background-position:220% center
+        }
+      }
+      .mcc-image-motion {
+        overflow:hidden;
+        transform:translateZ(0)
+      }
+      .mcc-image-motion img {
+        transition:transform 1.2s var(--mcc-ease),filter 1.2s ease;
+        will-change:transform
+      }
+      .mcc-image-motion.mcc-in img {
+        transform:scale(1.035);
+        filter:saturate(1.04) contrast(1.02)
+      }
+      .mcc-image-motion:hover img {
+        transform:scale(1.09)
+      }
+      .mcc-kenburns img {
+        animation:mccKenBurns 12s ease-in-out infinite alternate
+      }
+      @keyframes mccKenBurns {
+        from {
+          transform:scale(1.02)
+        }
+        to {
+          transform:scale(1.10)
+        }
+      }
+      .mcc-float {
+        animation:mccFloat 5s ease-in-out infinite
+      }
+      @keyframes mccFloat {
+        0%,100% {
+          transform:translateY(0)
+        }
+        50% {
+          transform:translateY(-9px)
+        }
+      }
+      .mcc-type {
+        display:inline-block;
+        white-space:nowrap;
+        overflow:hidden;
+        max-width:0;
+        vertical-align:bottom;
+        border-right:2px solid rgba(200,164,93,.9);
+        animation:mccType 3.2s steps(34,end) .25s forwards,mccCaret .7s step-end infinite
+      }
+      @keyframes mccType {
+        to {
+          max-width:42em
+        }
+      }
+      @keyframes mccCaret {
+        50% {
+          border-color:transparent
+        }
+      }
+      .mcc-facility-image {
+        height:150px;
+        border-radius:18px;
+        overflow:hidden;
+        margin:-4px -4px 22px;
+        position:relative;
+        background:#17312b
+      }
+      .mcc-facility-image img {
+        width:100%;
+        height:100%;
+        object-fit:cover;
+        display:block;
+        transition:transform 1.2s var(--mcc-ease),filter .8s ease
+      }
+      .mcc-facility-card:hover .mcc-facility-image img {
+        transform:scale(1.08);
+        filter:saturate(1.08)
+      }
+      .mcc-facility-image:after {
+        content:"";
+        position:absolute;
+        inset:0;
+        background:linear-gradient(180deg,transparent 35%,rgba(23,49,43,.55));
+        pointer-events:none
+      }
+      @media(prefers-reduced-motion:reduce) {
+        .mcc-gradient-text,.mcc-kenburns,.mcc-float,.mcc-type {
+          animation:none
+        }
+        .mcc-motion-ready .mcc-reveal {
+          opacity:1;
+          transform:none;
+          filter:none
+        }
+        .mcc-mask {
+          clip-path:none
+        }
+        .mcc-image-motion img {
+          transition:none
+        }
+      }
+    </style>
+    <style id="mcc-font-and-text-fix">
+      @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap');
+      :root {
+        --mcc-heading-font:'Poppins',Arial,sans-serif;
+        --mcc-body-font:'Open Sans',Arial,sans-serif
+      }
+      html,body {
+        font-family:var(--mcc-body-font)!important
+      }
+      h1,h2,h3,h4,h5,h6,.hero h1,.section-head h2,.eyebrow,.btn,.menu,.topbar {
+        font-family:var(--mcc-heading-font)!important
+      }
+      body {
+        font-size:18px;
+        line-height:1.65
+      }
+      .hero h1 {
+        font-size:clamp(52px,5.8vw,82px)!important;
+        line-height:1.04!important;
+        letter-spacing:-.035em!important
+      }
+      .hero h1 em {
+        display:inline!important
+      }
+      .hero p {
+        font-size:21px!important;
+        line-height:1.55!important
+      }
+      .hero .mcc-type {
+        font-size:18px!important
+      }
+      .eyebrow {
+        font-size:14px!important
+      }
+      .btn {
+        font-size:17px!important
+      }
+      .section-head h2 {
+        font-size:clamp(34px,4vw,52px)!important
+      }
+      .section-head p {
+        font-size:17px!important
+      }
+      .trust-item strong {
+        font-size:27px!important
+      }
+      .trust-item span {
+        font-size:14px!important
+      }
+      /* Keep the main hero headline visible in WeBoo: no clipping/masking on the primary title. */ .hero h1.mcc-mask,.hero h1 {
+        clip-path:none!important;
+        overflow:visible!important
+      }
+      .hero .mcc-mask.mcc-in {
+        clip-path:none!important
+      }
+      /* Mobile/WeBoo: increase readable text without changing the desktop canvas/layout. */ @media(max-width:1279px) {
+        body {
+          font-size:19px
+        }
+        .hero h1 {
+          font-size:clamp(58px,6vw,86px)!important
+        }
+        .hero p {
+          font-size:23px!important
+        }
+        .hero .mcc-type {
+          font-size:20px!important
+        }
+        .eyebrow {
+          font-size:15px!important
+        }
+        .btn {
+          font-size:18px!important;
+          padding:15px 24px!important
+        }
+        .section-head h2 {
+          font-size:54px!important
+        }
+        .section-head p {
+          font-size:18px!important
+        }
+        .card h3,.service h3,.person h3,.review h3 {
+          font-size:25px!important
+        }
+        .card p,.service p,.person p,.review p {
+          font-size:17px!important
+        }
+        footer {
+          font-size:17px!important
+        }
+      }
+    </style>
+    <style id="mcc-mobile-polish-v5">
+      /* ===== Mobile-device polish while preserving the approved desktop canvas ===== */ :root {
+        --mcc-ease-smooth:cubic-bezier(.22,1,.36,1)
+      }
+      /* Smooth premium card system */ .service,.person,.review,.contact-card,.map,.facility-card,.chip,.photo,.doctor-img,.hero-card,.carousel {
+        transform:translateZ(0);
+        will-change:transform,box-shadow;
+        transition:transform .55s var(--mcc-ease-smooth),box-shadow .55s var(--mcc-ease-smooth),border-color .45s ease,background-color .45s ease,filter .45s ease;
+      }
+      .service,.person,.review,.contact-card,.facility-card {
+        position:relative;
+        overflow:hidden;
+      }
+      .service::before,.person::before,.review::before,.contact-card::before,.facility-card::before {
+        content:"";
+        position:absolute;
+        inset:0;
+        pointer-events:none;
+        border-radius:inherit;
+        background:linear-gradient(115deg,transparent 20%,rgba(255,255,255,.14) 48%,transparent 70%);
+        transform:translateX(-130%);
+        transition:transform .9s var(--mcc-ease-smooth);
+        z-index:2;
+      }
+      .service:hover::before,.person:hover::before,.review:hover::before,.contact-card:hover::before,.facility-card:hover::before {
+        transform:translateX(130%)
+      }
+      .service:hover,.person:hover,.review:hover,.contact-card:hover,.facility-card:hover {
+        transform:translateY(-7px) scale(1.012);
+        box-shadow:0 24px 58px rgba(23,49,43,.16);
+        border-color:rgba(200,164,93,.55);
+      }
+      .service .icon,.facility-visual,.person .icon {
+        transition:transform .65s var(--mcc-ease-smooth),background-color .45s ease,color .45s ease;
+      }
+      .service:hover .icon,.person:hover .icon {
+        transform:translateY(-3px) rotate(-6deg) scale(1.08)
+      }
+      .facility-card:hover .facility-visual {
+        transform:translateY(-4px) rotate(2deg) scale(1.05)
+      }
+      /* Subtle animated border for premium cards */ .facility-card::after,.service::after,.person::after,.review::after {
+        content:"";
+        position:absolute;
+        inset:0;
+        border-radius:inherit;
+        padding:1px;
+        background:linear-gradient(120deg,transparent 15%,rgba(200,164,93,.6),transparent 48%,rgba(126,190,172,.45),transparent 80%);
+        -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+        -webkit-mask-composite:xor;
+        mask-composite:exclude;
+        opacity:0;
+        transition:opacity .5s ease;
+        pointer-events:none;
+        z-index:3;
+      }
+      .facility-card:hover::after,.service:hover::after,.person:hover::after,.review:hover::after {
+        opacity:1
+      }
+      /* Smooth entrance animation — replays when elements re-enter viewport */ /* Directional entrance: cards alternate from left/right, selected cards rise from below. */ .mcc-mobile-reveal {
+        opacity:0;
+        transform:translateY(34px) scale(.985);
+        filter:blur(3px);
+        transition:opacity .85s var(--mcc-ease-smooth),transform .85s var(--mcc-ease-smooth),filter .85s ease;
+        will-change:opacity,transform,filter
+      }
+      .mcc-mobile-reveal.mcc-mobile-in {
+        opacity:1;
+        transform:none;
+        filter:none
+      }
+      .mcc-mobile-reveal.mcc-from-left {
+        transform:translate3d(-72px,0,0) scale(.985)
+      }
+      .mcc-mobile-reveal.mcc-from-right {
+        transform:translate3d(72px,0,0) scale(.985)
+      }
+      .mcc-mobile-reveal.mcc-from-bottom {
+        transform:translate3d(0,52px,0) scale(.985)
+      }
+      .mcc-mobile-reveal.mcc-from-top {
+        transform:translate3d(0,-52px,0) scale(.985)
+      }
+      .mcc-mobile-reveal.mcc-mobile-in.mcc-from-left,.mcc-mobile-reveal.mcc-mobile-in.mcc-from-right,.mcc-mobile-reveal.mcc-mobile-in.mcc-from-bottom,.mcc-mobile-reveal.mcc-mobile-in.mcc-from-top {
+        transform:none
+      }
+      .mcc-mobile-reveal.mcc-stagger-1 {
+        transition-delay:.04s
+      }
+      .mcc-mobile-reveal.mcc-stagger-2 {
+        transition-delay:.11s
+      }
+      .mcc-mobile-reveal.mcc-stagger-3 {
+        transition-delay:.18s
+      }
+      .mcc-mobile-reveal.mcc-stagger-4 {
+        transition-delay:.25s
+      }
+      .mcc-mobile-reveal.mcc-stagger-5 {
+        transition-delay:.32s
+      }
+      .mcc-mobile-reveal.mcc-stagger-6 {
+        transition-delay:.39s
+      }
+      /* Images enter directionally too, then settle into a subtle zoom/focus state. */ .mcc-image-reveal {
+        opacity:0;
+        transform:translate3d(-64px,0,0) scale(.975);
+        filter:blur(4px);
+        transition:opacity .9s var(--mcc-ease-smooth),transform .9s var(--mcc-ease-smooth),filter .9s ease;
+        will-change:opacity,transform,filter
+      }
+      .mcc-image-reveal.mcc-image-in {
+        opacity:1;
+        transform:none;
+        filter:none
+      }
+      .mcc-image-reveal.mcc-image-right {
+        transform:translate3d(64px,0,0) scale(.975)
+      }
+      .mcc-image-reveal.mcc-image-bottom {
+        transform:translate3d(0,48px,0) scale(.975)
+      }
+      .mcc-image-reveal.mcc-image-in.mcc-image-right,.mcc-image-reveal.mcc-image-in.mcc-image-bottom {
+        transform:none
+      }
+      .mcc-stagger-1 {
+        transition-delay:.04s
+      }
+      .mcc-stagger-2 {
+        transition-delay:.10s
+      }
+      .mcc-stagger-3 {
+        transition-delay:.16s
+      }
+      .mcc-stagger-4 {
+        transition-delay:.22s
+      }
+      .mcc-stagger-5 {
+        transition-delay:.28s
+      }
+      .mcc-stagger-6 {
+        transition-delay:.34s
+      }
+      /* Better image motion without aggressive movement */ .photo img,.doctor-img img,.hero-img img,.slide img,.mcc-facility-image img {
+        will-change:transform;
+        transition:transform 1.25s var(--mcc-ease-smooth),filter .8s ease;
+      }
+      .photo:hover img,.doctor-img:hover img,.hero-img:hover img,.slide:hover img,.mcc-facility-image:hover img {
+        transform:scale(1.055);
+        filter:saturate(1.05) contrast(1.02)
+      }
+      /* Buttons: larger tap target + stable alignment */ .actions {
+        align-items:center;
+        gap:16px
+      }
+      .btn {
+        min-height:54px;
+        white-space:nowrap;
+        line-height:1.2
+      }
+      /* Device-specific typography. The desktop canvas remains 1280px; only phones get larger type. */ .phone-device body {
+        font-size:25px!important;
+        line-height:1.65!important
+      }
+      .phone-device h1,.phone-device h2,.phone-device h3,.phone-device h4 {
+        line-height:1.12!important
+      }
+      .phone-device .hero h1 {
+        font-size:clamp(68px,6.7vw,92px)!important;
+        letter-spacing:-.03em!important
+      }
+      .phone-device .hero p {
+        font-size:29px!important;
+        line-height:1.5!important;
+        max-width:720px!important
+      }
+      .phone-device .hero .mcc-type {
+        font-size:25px!important
+      }
+      .phone-device .eyebrow {
+        font-size:18px!important;
+        letter-spacing:.1em!important
+      }
+      .phone-device .btn {
+        font-size:23px!important;
+        min-height:68px!important;
+        padding:17px 28px!important
+      }
+      .phone-device .section-head h2 {
+        font-size:60px!important
+      }
+      .phone-device .section-head p {
+        font-size:23px!important
+      }
+      .phone-device .service h3,.phone-device .person h3,.phone-device .review h3,.phone-device .facility-card h3 {
+        font-size:31px!important
+      }
+      .phone-device .service p,.phone-device .person p,.phone-device .review p,.phone-device .facility-card p,.phone-device .contact-card p {
+        font-size:23px!important;
+        line-height:1.6!important
+      }
+      .phone-device .trust-item strong {
+        font-size:34px!important
+      }
+      .phone-device .trust-item span {
+        font-size:20px!important
+      }
+      .phone-device .hero-note {
+        font-size:18px!important
+      }
+      .phone-device .hero-note span {
+        font-size:18px!important
+      }
+      .phone-device .menu {
+        font-size:18px!important
+      }
+      .phone-device footer {
+        font-size:21px!important
+      }
+      /* Keep phone buttons and cards visually balanced inside the fixed desktop canvas. */ .phone-device .actions .btn {
+        min-width:250px
+      }
+      .phone-device .float-card {
+        padding:20px 24px;
+        max-width:285px
+      }
+      .phone-device .facility-card,.phone-device .service,.phone-device .person,.phone-device .review {
+        padding:30px
+      }
+      @media (hover:none) {
+        .service:hover,.person:hover,.review:hover,.contact-card:hover,.facility-card:hover {
+          transform:none;
+          box-shadow:inherit
+        }
+        .service:hover::before,.person:hover::before,.review:hover::before,.contact-card:hover::before,.facility-card:hover::before {
+          transform:none
+        }
+      }
+      @media(prefers-reduced-motion:reduce) {
+        .mcc-mobile-reveal,.mcc-image-reveal {
+          opacity:1!important;
+          transform:none!important;
+          filter:none!important;
+          transition:none!important
+        }
+        .service,.person,.review,.contact-card,.facility-card,.photo,.doctor-img,.hero-card,.carousel {
+          transition:none!important
+        }
+      }
+    </style>
+    <style id="desktop-white-gap-fix">
+      /* Desktop only: remove side white gap without changing mobile/tablet behavior. */   @media (min-width: 1280px) {
+        html, body {
+          width: 100% !important;
+          min-width: 0 !important;
+          max-width: none !important;
+          margin-left: 0 !important;
+          margin-right: 0 !important;
+          overflow-x: hidden !important;
+        }
+        body {
+          box-sizing: border-box;
+        }
+      }
+    </style>
+    <title>
+      Knee Pain &amp; Arthritis Treatment in Ujjain
+    </title>
+    <meta name="description" content="Knee Pain &amp; Arthritis Treatment in Ujjain. Mahakal Chiro Care in Ujjain provides personalized non-surgical pain management and care for relevant pain and mobility conditions. Call 9074584039.">
+    <meta property="og:title" content="Knee Pain &amp; Arthritis Treatment in Ujjain">
+    <meta property="og:description" content="Assessment and non-surgical supportive care for joint-related pain.">
+    <meta property="og:image" content="https://myappz-v2.b-cdn.net/agency/8ed3374a-cb53-4393-8571-25d9760cb5d0/sub/8c8c7f55-12f5-476b-8cfa-90d147225f2a/uploads/c8b62f03-68c2-47e3-975c-b02a054d41b6.webp">
+    <style data-su-responsive>
+      @media (max-width: 639.98px) {
+        html:not([data-su-device]) [data-su-rid="r5yzitij9"] {
+          grid-template-columns:repeat(2, minmax(0, 1fr)) !important;
+        }
+        html:not([data-su-device]) [data-su-rid="rbo2kn05p"] {
+          grid-template-columns:repeat(3, minmax(0, 1fr)) !important;
+        }
+      }
+    </style>
+    <style id="su-anim-style">
+      @media (prefers-reduced-motion: reduce) {
+        [data-su-anim] {
+          animation:none !important;
+          opacity:1 !important;
+          transform:none !important;
+        }
+      }
+      html:not(.su-canvas-editing) [data-su-anim][data-su-anim-trigger]:not([data-su-anim-run]) {
+        opacity:0;
+      }
+      [data-su-anim][data-su-anim-run] {
+        animation-duration:var(--su-anim-duration,.6s);
+        animation-delay:var(--su-anim-delay,0s);
+        animation-timing-function:var(--su-anim-ease,cubic-bezier(.22,1,.36,1));
+        animation-iteration-count:var(--su-anim-repeat,1);
+        animation-fill-mode:both;
+      }
+      [data-su-anim="fade-in"][data-su-anim-run] {
+        animation-name:suFadeIn;
+      }
+      [data-su-anim="slide-up"][data-su-anim-run] {
+        animation-name:suSlideUp;
+      }
+      [data-su-anim="slide-down"][data-su-anim-run] {
+        animation-name:suSlideDown;
+      }
+      [data-su-anim="slide-left"][data-su-anim-run] {
+        animation-name:suSlideLeft;
+      }
+      [data-su-anim="slide-right"][data-su-anim-run] {
+        animation-name:suSlideRight;
+      }
+      [data-su-anim="zoom-in"][data-su-anim-run] {
+        animation-name:suZoomIn;
+      }
+      [data-su-anim="zoom-out"][data-su-anim-run] {
+        animation-name:suZoomOut;
+      }
+      [data-su-anim="flip-in"][data-su-anim-run] {
+        animation-name:suFlipIn;
+      }
+      [data-su-anim="rotate-in"][data-su-anim-run] {
+        animation-name:suRotateIn;
+      }
+      [data-su-anim="bounce-in"][data-su-anim-run] {
+        animation-name:suBounceIn;
+      }
+      [data-su-anim="pulse"] {
+        animation:suPulse var(--su-anim-duration,2s) var(--su-anim-ease,ease-in-out) var(--su-anim-delay,0s) var(--su-anim-repeat,infinite);
+      }
+      [data-su-anim="bounce"] {
+        animation:suBounce var(--su-anim-duration,1s) var(--su-anim-delay,0s) var(--su-anim-repeat,infinite);
+      }
+      [data-su-anim="spin"] {
+        animation:suSpin var(--su-anim-duration,1s) linear var(--su-anim-delay,0s) var(--su-anim-repeat,infinite);
+      }
+      [data-su-anim="ping"] {
+        animation:suPing var(--su-anim-duration,1s) cubic-bezier(0,0,.2,1) var(--su-anim-delay,0s) var(--su-anim-repeat,infinite);
+      }
+      [data-su-anim="wobble"] {
+        animation:suWobble var(--su-anim-duration,1s) var(--su-anim-delay,0s) var(--su-anim-repeat,infinite);
+      }
+      [data-su-anim="shake"] {
+        animation:suShake var(--su-anim-duration,.82s) var(--su-anim-delay,0s) var(--su-anim-repeat,infinite);
+      }
+      @keyframes suFadeIn {
+        from {
+          opacity:0
+        }
+        to {
+          opacity:1
+        }
+      }
+      @keyframes suSlideUp {
+        from {
+          opacity:0;
+          transform:translateY(24px)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      @keyframes suSlideDown {
+        from {
+          opacity:0;
+          transform:translateY(-24px)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      @keyframes suSlideLeft {
+        from {
+          opacity:0;
+          transform:translateX(24px)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      @keyframes suSlideRight {
+        from {
+          opacity:0;
+          transform:translateX(-24px)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      @keyframes suZoomIn {
+        from {
+          opacity:0;
+          transform:scale(.9)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      @keyframes suZoomOut {
+        from {
+          opacity:0;
+          transform:scale(1.1)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      @keyframes suFlipIn {
+        from {
+          opacity:0;
+          transform:perspective(400px) rotateX(-90deg)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      @keyframes suRotateIn {
+        from {
+          opacity:0;
+          transform:rotate(-8deg) scale(.95)
+        }
+        to {
+          opacity:1;
+          transform:none
+        }
+      }
+      @keyframes suBounceIn {
+        0% {
+          opacity:0;
+          transform:scale(.8)
+        }
+        60% {
+          opacity:1;
+          transform:scale(1.05)
+        }
+        100% {
+          transform:scale(1)
+        }
+      }
+      @keyframes suPulse {
+        0%,100% {
+          opacity:1
+        }
+        50% {
+          opacity:.5
+        }
+      }
+      @keyframes suSpin {
+        to {
+          transform:rotate(360deg)
+        }
+      }
+      @keyframes suBounce {
+        0%,100% {
+          transform:translateY(0)
+        }
+        50% {
+          transform:translateY(-15%)
+        }
+      }
+      @keyframes suPing {
+        75%,100% {
+          transform:scale(1.4);
+          opacity:0
+        }
+      }
+      @keyframes suWobble {
+        0%,100% {
+          transform:none
+        }
+        15% {
+          transform:translateX(-6%) rotate(-3deg)
+        }
+        30% {
+          transform:translateX(5%) rotate(2deg)
+        }
+        45% {
+          transform:translateX(-4%) rotate(-2deg)
+        }
+        60% {
+          transform:translateX(3%) rotate(1deg)
+        }
+        75% {
+          transform:translateX(-2%)
+        }
+      }
+      @keyframes suShake {
+        0%,100% {
+          transform:none
+        }
+        20% {
+          transform:translateX(-6px)
+        }
+        40% {
+          transform:translateX(6px)
+        }
+        60% {
+          transform:translateX(-4px)
+        }
+        80% {
+          transform:translateX(4px)
+        }
+      }
+    </style>
+    <noscript id="su-anim-noscript">
+      <style>
+        [data-su-anim] {
+          opacity:1 !important;
+        }
+      </style>
+    </noscript>
+    <script id="su-anim-init">
+      (function(){
+        function run(){
+          if (document.documentElement.classList.contains('su-canvas-editing')) return;
+          var els = document.querySelectorAll('[data-su-anim][data-su-anim-trigger]');
+          if (!els.length) return;
+          var scroll = [];
+          els.forEach(function(el){
+            if (el.getAttribute('data-su-anim-trigger') === 'load') el.setAttribute('data-su-anim-run','');
+            else scroll.push(el);
+          });
+          if (scroll.length && 'IntersectionObserver' in window){
+            var io = new IntersectionObserver(function(entries){
+              entries.forEach(function(e){ if (e.isIntersecting){ e.target.setAttribute('data-su-anim-run',''); io.unobserve(e.target); } });
+            }, { threshold: 0.15 });
+            scroll.forEach(function(el){ io.observe(el); });
+          } else {
+            scroll.forEach(function(el){ el.setAttribute('data-su-anim-run',''); });
+          }
+        }
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+      })();
+    </script>
+  <link rel="canonical" href="https://mahakalchirocare.in/treatment-knee-arthritis">
+</head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+      <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T552FNMS"
+height="0" width="0" style="display:none;visibility:hidden">
+      </iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <header class="nav">
+      <div class="container navin">
+        <a aria-label="Mahakal Chiro Care &amp; Wellness Centre" class="logo" href="index.html">
+          <img alt="Mahakal Chiro Care &amp; Wellness Centre" class="official-logo" decoding="async" loading="lazy" src="https://myappz-v2.b-cdn.net/agency/8ed3374a-cb53-4393-8571-25d9760cb5d0/sub/8c8c7f55-12f5-476b-8cfa-90d147225f2a/uploads/c8b62f03-68c2-47e3-975c-b02a054d41b6.webp" style="filter: brightness(200%) contrast(200%) saturate(200%); box-shadow: none;">
+        </a>
+        <nav aria-label="Main navigation" class="menu">
+          <a href="index.html">
+            Home
+          </a>
+          <a href="about.html">
+            About
+          </a>
+          <a href="treatments.html">
+            Treatments
+          </a>
+          <a href="gallery.html">
+            Gallery
+          </a>
+          <a href="doctor.html">
+            Doctor
+          </a>
+          <a href="contact.html">
+            Contact
+          </a>
+          <a href="https://wa.me/919074584039?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20at%20Mahakal%20Chiro%20Care." class="btn btn-primary nav-appointment" style="" data-su-popup-trigger="" data-su-action="Open a popup">
+            Book Appointment
+          </a>
+        </nav>
+        <button type="button" aria-label="Open menu" aria-expanded="false" class="mobile" onclick="(function(b){var m=b.parentElement.querySelector('.menu');var o=m.classList.toggle('mobile-open');b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Close menu':'Open menu');})(this)">
+          ☰
+        </button>
+      </div>
+    </header>
+    <section class="page-hero" style="background-image: url(&quot;https://myappz-v2.b-cdn.net/agency/8ed3374a-cb53-4393-8571-25d9760cb5d0/sub/8c8c7f55-12f5-476b-8cfa-90d147225f2a/uploads/01cd9cc6-0cb2-48d0-af84-b0eb52baa7c1.png&quot;); background-size: cover; background-position: center center; background-repeat: no-repeat;">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">
+            Home
+          </a>
+          <span>
+            /
+          </span>
+          Treatment
+        </div>
+        <div class="eyebrow">
+          Treatment
+        </div>
+        <h1>
+          Knee Pain &amp; Arthritis Care
+        </h1>
+        <p>
+          Assessment and non-surgical supportive care for joint-related pain.
+        </p>
+      </div>
+    </section>
+    <main class="page-content">
+      <div class="container">
+        <div class="detail-grid">
+          <article class="detail-card" data-su-anim="slide-down" data-su-anim-trigger="scroll">
+            <div class="icon" style="width:52px;height:52px;display:grid;place-items:center;border-radius:16px;background:var(--mint);font-size:24px;color:var(--brand);margin-bottom:22px">
+              ◌
+            </div>
+            <h2>
+              Supportive non-surgical knee care
+            </h2>
+            <p>
+              Assessment and non-surgical supportive care for joint-related pain.
+            </p>
+            <h3>
+              Care approach
+            </h3>
+            <p>
+              Assessment can consider movement, strength, joint function and activity demands before building a conservative care plan.
+            </p>
+            <h3>
+              What the page covers
+            </h3>
+            <p>
+              The focus is practical support for mobility, function and symptom management.
+            </p>
+            <ul>
+              <li>
+                Individual clinical assessment
+              </li>
+              <li>
+                Movement and functional guidance
+              </li>
+              <li>
+                Conservative care planning when appropriate
+              </li>
+              <li>
+                Rehabilitation and follow-up support based on need
+              </li>
+            </ul>
+            <div class="more-wrap">
+              <a href="https://wa.me/919074584039?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20at%20Mahakal%20Chiro%20Care." class="btn btn-primary" data-su-action="Open a popup" data-su-popup-trigger="">
+                Book Consultation →
+              </a>
+              <a class="click-more" href="treatments.html" style="margin-left:10px">
+                All Treatments ↗
+              </a>
+            </div>
+          </article>
+          <aside class="detail-aside" data-su-anim="slide-up" data-su-anim-trigger="scroll">
+            <div class="eyebrow">
+              Mahakal Chiro Care
+            </div>
+            <h3>
+              Knee Pain &amp; Arthritis Care
+            </h3>
+            <p>
+              Assessment and non-surgical supportive care for joint-related pain.
+            </p>
+            <a class="btn btn-primary" href="tel:+918349495069">
+              ☎ Call 8349495069
+            </a>
+            <a href="https://wa.me/919074584039?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20at%20Mahakal%20Chiro%20Care." class="btn btn-light" data-su-action="Open a popup" data-su-popup-trigger="">
+              Book Consultation →
+            </a>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <section class="seo-faq-section" id="pain-faq">
+      <div class="seo-faq-wrap" data-su-anim="zoom-out" data-su-anim-trigger="scroll">
+        <div class="seo-faq-eyebrow">
+          Pain &amp; Treatment FAQs
+        </div>
+        <h2 class="seo-faq-title">
+          Knee Pain &amp; Arthritis Treatment in Ujjain – Common Questions
+        </h2>
+        <p class="seo-faq-intro">
+          Helpful answers for people researching pain treatment, spine care, mobility and non-surgical options in Ujjain. Treatment suitability depends on individual clinical assessment.
+        </p>
+        <div class="seo-faq-grid" data-su-style-mobile="{&quot;gridTemplateColumns&quot;:&quot;repeat(2, minmax(0, 1fr))&quot;}" data-su-rid="r5yzitij9">
+          <details class="seo-faq-item">
+            <summary>
+              Where can I get knee pain treatment Ujjain in Ujjain?
+            </summary>
+            <div class="seo-faq-answer">
+              Mahakal Chiro Care lists knee pain &amp; arthritis as a service area and provides consultations in Ujjain.
+            </div>
+          </details>
+          <details class="seo-faq-item">
+            <summary>
+              Is knee pain &amp; arthritis treated without surgery?
+            </summary>
+            <div class="seo-faq-answer">
+              The centre describes its approach as non-surgical pain management. Suitability depends on individual clinical assessment.
+            </div>
+          </details>
+          <details class="seo-faq-item">
+            <summary>
+              Can knee pain &amp; arthritis cause ongoing pain or mobility problems?
+            </summary>
+            <div class="seo-faq-answer">
+              Pain and mobility symptoms vary by condition. A clinical assessment can help identify contributing factors and appropriate care.
+            </div>
+          </details>
+          <details class="seo-faq-item">
+            <summary>
+              Can I consult for severe or long-standing knee pain &amp; arthritis?
+            </summary>
+            <div class="seo-faq-answer">
+              Yes, you can discuss persistent symptoms during a consultation. Severe, sudden or worsening symptoms may require prompt medical assessment.
+            </div>
+          </details>
+          <details class="seo-faq-item">
+            <summary>
+              Is this service suitable for pain that keeps coming back?
+            </summary>
+            <div class="seo-faq-answer">
+              Recurring pain should be assessed to understand the underlying cause and contributing factors rather than relying only on temporary symptom relief.
+            </div>
+          </details>
+          <details class="seo-faq-item">
+            <summary>
+              Can I bring my previous reports for knee pain &amp; arthritis?
+            </summary>
+            <div class="seo-faq-answer">
+              Yes. Relevant scans, reports, prescriptions and previous treatment details can help provide useful clinical history.
+            </div>
+          </details>
+          <details class="seo-faq-item">
+            <summary>
+              How do I book knee pain &amp; arthritis consultation in Ujjain?
+            </summary>
+            <div class="seo-faq-answer">
+              Call 9074584039 or use the appointment option on the website.
+            </div>
+          </details>
+          <details class="seo-faq-item">
+            <summary>
+              Where is the centre for knee pain &amp; arthritis treatment?
+            </summary>
+            <div class="seo-faq-answer">
+              Dhabla Fanta, near Bansal Warehouse, Unhel–Nagda Road, Ujjain, Madhya Pradesh.
+            </div>
+          </details>
+          <details class="seo-faq-item">
+            <summary>
+              Does Mahakal Chiro Care provide personalized pain care?
+            </summary>
+            <div class="seo-faq-answer">
+              The centre describes personalized therapy plans and one-to-one patient care as part of its approach.
+            </div>
+          </details>
+          <details class="seo-faq-item">
+            <summary>
+              Can I ask whether my pain needs surgery?
+            </summary>
+            <div class="seo-faq-answer">
+              You can discuss your symptoms and treatment options during consultation. Any decision about surgery should be based on appropriate clinical evaluation.
+            </div>
+          </details>
+          <details class="seo-faq-item">
+            <summary>
+              Can I call before visiting for knee pain &amp; arthritis?
+            </summary>
+            <div class="seo-faq-answer">
+              Yes. Call 9074584039 for appointment or enquiry.
+            </div>
+          </details>
+          <details class="seo-faq-item">
+            <summary>
+              What should I do if my pain is sudden or associated with weakness?
+            </summary>
+            <div class="seo-faq-answer">
+              Sudden severe pain, progressive weakness, new bowel or bladder problems, or other neurological warning signs should receive urgent medical evaluation.
+            </div>
+          </details>
+        </div>
+        <div class="seo-cta">
+          <div>
+            <strong>
+              Need help with your pain?
+            </strong>
+            <span>
+              Call Mahakal Chiro Care: 9074584039
+            </span>
+          </div>
+          <a class="btn btn-primary" href="tel:+919074584039">
+            Call Now →
+          </a>
+        </div>
+      </div>
+    </section>
+    <footer class="scene-up-static scene-next" style="min-height: 384px;">
+      <div class="container foot-grid" data-su-style-mobile="{&quot;gridTemplateColumns&quot;:&quot;repeat(3, minmax(0, 1fr))&quot;}" data-su-rid="rbo2kn05p">
+        <div class="">
+          <div class="foot-brand">
+            Mahakal Chiro Care
+          </div>
+          <p style="font-size:13px;max-width:420px">
+            Advanced non-surgical pain management, chiropractic care, physiotherapy and rehabilitation-focused wellness care in Ujjain.
+          </p>
+          <a href="https://wa.me/919074584039?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20at%20Mahakal%20Chiro%20Care." class="btn btn-primary" style="" data-su-popup-trigger="" data-su-action="Open a popup">
+            Book Appointment
+          </a>
+          <div aria-label="Social media links" class="footer-social">
+            <span class="footer-social-label">
+              Follow Mahakal Chiro Care
+            </span>
+            <div class="social-links">
+              <a aria-label="Facebook" href="https://www.facebook.com/profile.php?id=100069290821012" rel="noopener noreferrer" target="_blank" title="Facebook">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M13.5 8H16V4.5c-.43-.06-1.9-.18-3.57-.18-3.53 0-5.95 2.15-5.95 6.1V13H2.5v3.9h3.98V24h4.86v-7.1h4.02l.64-3.9h-4.66v-2.22c0-1.13.31-1.88 2.16-1.88Z">
+                  </path>
+                </svg>
+              </a>
+              <a aria-label="Instagram" href="https://www.instagram.com/mahakalchirocare?stkn=aXN0bHlmaGxqeTll" rel="noopener noreferrer" target="_blank" title="Instagram">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M7.2 2h9.6A5.2 5.2 0 0 1 22 7.2v9.6a5.2 5.2 0 0 1-5.2 5.2H7.2A5.2 5.2 0 0 1 2 16.8V7.2A5.2 5.2 0 0 1 7.2 2Zm0 2A3.2 3.2 0 0 0 4 7.2v9.6A3.2 3.2 0 0 0 7.2 20h9.6a3.2 3.2 0 0 0 3.2-3.2V7.2A3.2 3.2 0 0 0 16.8 4H7.2Zm9.85 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z">
+                  </path>
+                </svg>
+              </a>
+              <a aria-label="YouTube" href="https://youtube.com/@mahakalchirocare?si=XcnssAZN14Jl96hP" rel="noopener noreferrer" target="_blank" title="YouTube">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.56A3.02 3.02 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.88.56 9.38.56 9.38.56s7.5 0 9.38-.56a3.02 3.02 0 0 0 2.12-2.14A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.6 15.5v-7l6.2 3.5-6.2 3.5Z">
+                  </path>
+                </svg>
+              </a>
+              <a aria-label="WhatsApp" class="wa" href="https://wa.me/918349495069" rel="noopener noreferrer" target="_blank" title="WhatsApp">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M20.5 3.5A11.93 11.93 0 0 0 12.02 0C5.42 0 .05 5.37.05 11.97c0 2.11.55 4.17 1.59 5.99L0 24l6.2-1.62a11.96 11.96 0 0 0 5.81 1.48h.01c6.6 0 11.97-5.37 11.97-11.97 0-3.2-1.25-6.2-3.49-8.39ZM12.02 21.9h-.01a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-3.68.96.98-3.59-.23-.37a9.93 9.93 0 1 1 8.35 4.6Zm5.45-7.44c-.3-.15-1.78-.88-2.05-.98-.27-.1-.47-.15-.67.15-.2.3-.77.98-.94 1.18-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.03-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.13 3.25 5.16 4.56.72.31 1.28.5 1.72.64.72.23 1.37.2 1.89.12.58-.09 1.78-.73 2.03-1.44.25-.71.25-1.32.17-1.44-.07-.12-.27-.19-.57-.34Z">
+                  </path>
+                </svg>
+              </a>
+              <a aria-label="WhatsApp Channel" class="channel" href="https://whatsapp.com/channel/0029VaiqVzp6BIEbiVObTq2o" rel="noopener noreferrer" target="_blank" title="WhatsApp Channel">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M20.5 3.5A11.93 11.93 0 0 0 12.02 0C5.42 0 .05 5.37.05 11.97c0 2.11.55 4.17 1.59 5.99L0 24l6.2-1.62a11.96 11.96 0 0 0 5.81 1.48h.01c6.6 0 11.97-5.37 11.97-11.97 0-3.2-1.25-6.2-3.49-8.39ZM12.02 21.9h-.01a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-3.68.96.98-3.59-.23-.37a9.93 9.93 0 1 1 8.35 4.6Zm4.1-10.1-3.18 3.18-1.63-1.63-1.41 1.41 3.04 3.04 4.59-4.59-1.41-1.41Z">
+                  </path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column;">
+          <h4>
+            Quick Links
+          </h4>
+          <a href="about.html">
+            About Us
+          </a>
+          <a href="treatments.html">
+            Treatments
+          </a>
+          <a href="gallery.html">
+            Gallery
+          </a>
+          <a href="doctor.html">
+            Meet Dr. Jitendra Parmar
+          </a>
+          <a href="index.html#reviews">
+            Testimonials
+          </a>
+          <a href="contact.html">
+            Contact
+          </a>
+        </div>
+        <div style="display: flex; flex-direction: column;">
+          <h4>
+            Our Services
+          </h4>
+          <a href="treatment-slip-disc.html">
+            Slip Disc / Disc Bulge
+          </a>
+          <a href="treatment-sciatica.html">
+            Sciatica &amp; Nerve Pain
+          </a>
+          <a href="treatment-knee-arthritis.html">
+            Knee Pain &amp; Arthritis
+          </a>
+          <a href="treatment-migraine-headache.html">
+            Migraine &amp; Headache
+          </a>
+          <a href="treatment-sports-injury.html">
+            Sports Injury Rehab
+          </a>
+        </div>
+      </div>
+      <div class="container copyright">
+        <span>
+          © 2026 Mahakal Chiro Care &amp; Wellness Centre. All Rights Reserved.
+        </span>
+        <span>
+          mahakalchirocare.in
+        </span>
+      </div>
+    </footer>
+    <script>
+            document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href').slice(1),el=document.getElementById(id);if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth',block:'start'})}})});
+          
+    </script>
+    <script id="mahakal-navbar-mobile-close">
+            (function(){document.addEventListener("click",function(e){var a=e.target.closest(".nav .menu a");if(!a)return;var n=a.closest(".nav"),m=n&&n.querySelector(".menu"),b=n&&n.querySelector(".mobile");if(m)m.classList.remove("mobile-open");if(b){b.setAttribute("aria-expanded","false");b.setAttribute("aria-label","Open menu");}});window.addEventListener("resize",function(){if(window.innerWidth>980)document.querySelectorAll(".nav .menu").forEach(function(m){m.classList.remove("mobile-open")});});})();
+          
+    </script>
+    <script id="mahakal-premium-motion-v3-js">
+            (function(){
+              function init(){
+                document.documentElement.classList.add('mcc-motion-ready');
+                var selectors=['.section-head h2','.section-head p','.photo','.doctor-img','.hero-img','.contact-card','.service','.person','.review','.map','.facility-card','.carousel'];
+                var delay=0;
+                selectors.forEach(function(sel){document.querySelectorAll(sel).forEach(function(el){
+                  if(el.dataset.mccMotionBound)return; el.dataset.mccMotionBound='1'; el.classList.add('mcc-reveal');
+                })});
+                document.querySelectorAll('.photo,.doctor-img,.hero-img,.carousel,.mcc-facility-image').forEach(function(el){el.classList.add('mcc-image-motion')});
+                document.querySelectorAll('.hero h1').forEach(function(el){el.classList.add('mcc-mask')});
+                document.querySelectorAll('.hero .eyebrow').forEach(function(el){el.classList.add('mcc-gradient-text')});
+                document.querySelectorAll('.hero p').forEach(function(el){el.classList.add('mcc-reveal')});
+                document.querySelectorAll('.facility-visual').forEach(function(el){el.classList.add('mcc-float')});
+                if('IntersectionObserver' in window){
+                  var io=new IntersectionObserver(function(entries){entries.forEach(function(e){
+                    if(e.isIntersecting){e.target.classList.add('mcc-in');}
+                    else {e.target.classList.remove('mcc-in');}
+                  })},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+                  document.querySelectorAll('.mcc-reveal,.mcc-mask').forEach(function(el){io.observe(el)});
+                }else document.querySelectorAll('.mcc-reveal,.mcc-mask').forEach(function(el){el.classList.add('mcc-in')});
+                /* lightweight 3D tilt: desktop pointer only, no effect on touch */
+                if(window.matchMedia && window.matchMedia('(hover:hover) and (pointer:fine)').matches){
+                  document.querySelectorAll('.photo,.doctor-img,.hero-img,.mcc-facility-image').forEach(function(card){
+                    card.addEventListener('pointermove',function(e){var r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform='perspective(900px) rotateX('+(-y*3)+'deg) rotateY('+(x*3)+'deg)'});
+                    card.addEventListener('pointerleave',function(){card.style.transform=''});
+                  });
+                }
+              }
+              if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+            })();
+          
+    </script>
+    <script id="mcc-mobile-polish-js-v5">
+            (function(){
+              function isPhone(){
+                var sw=(screen&&screen.width)||0, sh=(screen&&screen.height)||0;
+                return sw>0 && sw<=600;
+              }
+              function init(){
+                if(isPhone()) document.documentElement.classList.add('phone-device');
+                var cards=document.querySelectorAll('.service,.person,.review,.contact-card,.facility-card,.cta,.hero-card');
+                cards.forEach(function(el,i){
+                  if(!el.classList.contains('mcc-mobile-reveal')) el.classList.add('mcc-mobile-reveal');
+                  el.classList.add('mcc-stagger-'+((i%6)+1));
+                  var dir=i%4;
+                  if(dir===0) el.classList.add('mcc-from-left');
+                  else if(dir===1) el.classList.add('mcc-from-right');
+                  else if(dir===2) el.classList.add('mcc-from-bottom');
+                  else el.classList.add('mcc-from-top');
+                });
+                var images=document.querySelectorAll('.photo,.doctor-img,.hero-img,.slide,.mcc-facility-image,.carousel img');
+                images.forEach(function(el,i){
+                  el.classList.add('mcc-image-reveal');
+                  if(i%3===1) el.classList.add('mcc-image-right');
+                  else if(i%3===2) el.classList.add('mcc-image-bottom');
+                });
+                var reveal=document.querySelectorAll('.mcc-mobile-reveal');
+                var imageReveal=document.querySelectorAll('.mcc-image-reveal');
+                if(!('IntersectionObserver' in window)) { reveal.forEach(function(el){el.classList.add('mcc-mobile-in')}); return; }
+                var io=new IntersectionObserver(function(entries){
+                  entries.forEach(function(entry){
+                    if(entry.isIntersecting){
+                      entry.target.classList.add(entry.target.classList.contains('mcc-image-reveal')?'mcc-image-in':'mcc-mobile-in');
+                    }else{
+                      entry.target.classList.remove('mcc-mobile-in','mcc-image-in');
+                    }
+                  });
+                },{threshold:.12,rootMargin:'0px 0px -7% 0px'});
+                reveal.forEach(function(el){io.observe(el)});
+                imageReveal.forEach(function(el){io.observe(el)});
+              }
+              if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init,{once:true}); else init();
+            })();
+          
+    </script>
+    <!--su-popup:start-->
+    <style data-su-popup-style="">
+      [data-su-popup-root] {
+        position:fixed;
+        inset:0;
+        z-index:2147483000;
+        display:none;
+        align-items:center;
+        justify-content:center;
+        padding:20px;
+        box-sizing:border-box
+      }
+      [data-su-popup-root].su-popup--open {
+        display:flex
+      }
+      [data-su-popup-overlay] {
+        position:absolute;
+        inset:0;
+        background:rgba(0, 0, 0, 0.6);
+        backdrop-filter:blur(1px)
+      }
+      [data-su-popup-card] {
+        position:relative;
+        box-sizing:border-box;
+        width:100%;
+        max-width:480px;
+        max-height:90vh;
+        overflow:auto;
+        background:#ffffff;
+        border-radius:16px;
+        padding:32px;
+        box-shadow:0 24px 70px rgba(0,0,0,.35);
+        animation:suPopupIn .24s cubic-bezier(.16,1,.3,1)
+      }
+      [data-su-popup-close] {
+        position:absolute;
+        top:12px;
+        right:12px;
+        width:32px;
+        height:32px;
+        display:inline-flex;
+        align-items:center;
+        justify-content:center;
+        border:none;
+        cursor:pointer;
+        line-height:1;
+        font-size:18px;
+        border-radius:999px;
+        color:#374151;
+        background:#f3f4f6;
+        transition:opacity .15s,transform .15s
+      }
+      [data-su-popup-close]:hover {
+        opacity:.8
+      }
+      [data-su-popup-close] svg {
+        width:18px;
+        height:18px;
+        display:block;
+        pointer-events:none
+      }
+      [data-su-popup-content] {
+        min-height:80px
+      }
+      @keyframes suPopupIn {
+        from {
+          opacity:0;
+          transform:scale(.92)
+        }
+        to {
+          opacity:1;
+          transform:scale(1)
+        }
+      }
+    </style>
+    <div data-su-popup-root="" id="su-popup" role="dialog" aria-modal="true" aria-label="Popup" data-trigger="load" data-delay="3000" data-once="true" data-close-overlay="true" data-close-esc="true" class="">
+      <div data-su-popup-overlay="">
+      </div>
+      <div data-su-popup-card="">
+        <button data-su-popup-close="" type="button" aria-label="Close">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true">
+            <path d="M18 6 6 18">
+            </path>
+            <path d="m6 6 12 12">
+            </path>
+          </svg>
+        </button>
+        <div data-su-popup-content="">
+          <div class="su-form" data-su-form="true" data-su-form-id="fc56c46d-a42a-4922-a68a-0850d367c9b2" data-su-sub-account="8c8c7f55-12f5-476b-8cfa-90d147225f2a" data-su-instance="website-form-5-iob7ua" style="--su-primary:hsl(220 70% 55%);--su-primary-weak:hsl(220 70% 55%)26;--su-card-bg:#ffffff;--su-card-bg-img:none;--su-card-radius:10px;--su-card-shadow:0 1px 3px rgba(0,0,0,.08);--su-card-border:rgba(0,0,0,.08);--su-card-border-w:1px;--su-card-pad:32px 32px 32px 32px;--su-text:#1a1a2e;--su-heading:#1a1a2e;--su-desc:rgba(0,0,0,0.45);--su-label:#1a1a2e;--su-input-bg:transparent;--su-input-text:#1a1a2e;--su-input-border:#d1d5db;--su-input-radius:8px;--su-placeholder:rgba(0,0,0,0.35);--su-opt-bg:#ffffff;--su-opt-text:#1a1a2e;--su-btn-bg:hsl(220 70% 55%);--su-btn-bg-img:none;--su-btn-text:hsl(0 0% 100%);--su-btn-radius:8px;--su-req:#dc2626;--su-err:#ef4444;--su-focus:hsl(220 70% 55%);--su-divider:#e5e7eb;--su-field-gap:16px;font-family:system-ui, sans-serif;max-width:700px;margin:0 auto;" data-su-form-version="2026-09-02T08:59:12.365+00:00">
+            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@25/build/css/intlTelInput.css">
+            <div class="su-form-mount">
+            </div>
+            <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25/build/js/intlTelInputWithUtils.min.js"></script>
+            
+            
+          </div>
+        </div>
+      </div>
+    </div>
+    <script data-su-popup-script="">
+            (function(){if(window.__SU_BUILDER__)return;var r=document.querySelector('[data-su-popup-root]');if(!r)return;var KEY='su-popup-seen-'+(r.id||'default');function open(force){if(!force&&r.getAttribute('data-once')==='true'&&sessionStorage.getItem(KEY))return;r.classList.add('su-popup--open');if(r.getAttribute('data-once')==='true'){try{sessionStorage.setItem(KEY,'1')}catch(e){}}}function close(){r.classList.remove('su-popup--open')}r.querySelectorAll('[data-su-popup-close]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();close()})});if(r.getAttribute('data-close-overlay')==='true'){var o=r.querySelector('[data-su-popup-overlay]');if(o)o.addEventListener('click',close)}if(r.getAttribute('data-close-esc')==='true'){document.addEventListener('keydown',function(e){if(e.key==='Escape')close()})}document.addEventListener('click',function(e){var n=e.target;var t=n&&n.closest?n.closest('[data-su-popup-trigger]'):null;if(!t)return;e.preventDefault();e.stopImmediatePropagation();open(true)},true);var t=(r.getAttribute('data-trigger')||'').split(',');if(t.indexOf('load')>-1){open()}if(t.indexOf('delay')>-1){setTimeout(open,parseInt(r.getAttribute('data-delay')||'3000',10))}if(t.indexOf('exit')>-1){var armed=false;setTimeout(function(){armed=true},1200);document.addEventListener('mouseout',function(e){if(armed&&!e.relatedTarget&&e.clientY<=0)open()})}})();
+          
+    </script>
+    <!--su-popup:end-->
+    <script data-reveal-fix="">
+            (function(){
+              var SEL = '.reveal,[data-sa-reveal],[data-reveal],[data-animate],[data-aos],[data-scroll],.scroll-reveal,.fade-in-section,.animate-on-scroll,.reveal-on-scroll';
+              var CLASSES = ['visible','sa-visible','aos-animate','in-view','is-visible','active','show','animated'];
+              function revealAll(){
+                try {
+                  document.querySelectorAll(SEL).forEach(function(el){
+                    for (var i=0;i<CLASSES.length;i++) el.classList.add(CLASSES[i]);
+                  });
+                } catch(e){}
+              }
+              if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', revealAll);
+              else revealAll();
+              setTimeout(revealAll, 150);
+              setTimeout(revealAll, 500);
+            })();
+          
+    </script>
+  <style>[data-su-popup-root]{display:none!important}</style>
+<script>(function(){var U='https://wa.me/919074584039?text='+encodeURIComponent('Hello, I want to book an appointment at Mahakal Chiro Care.');
+window.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-su-popup-trigger]');if(t){e.preventDefault();e.stopImmediatePropagation();location.href=U;}},true);
+document.querySelectorAll('[data-su-form]').forEach(function(f){if(f.closest('[data-su-popup-root]'))return;f.innerHTML='<a href="'+U+'" style="display:inline-block;background:#128C4B;color:#fff;padding:14px 24px;border-radius:999px;text-decoration:none;font-weight:600">Book appointment on WhatsApp</a>';});})();</script>
+</body>
+</html>
